@@ -15,6 +15,176 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-11-30",
+    "date": "2026-11-30",
+    "displayDate": "11/30/2026",
+    "weekday": "Monday",
+    "tag": "MONDAY",
+    "edition": "11/30/2026",
+    "cover": "https://www.yankodesign.com/images/design_news/2026/11/the-ren-matcha-maker-swaps-wrist-flicks-for-a-brass-knob/weber-worskhop-ren-matcha-maker-11.jpg",
+    "intro": "Overview of the latest publications in design, AI, environment and society, including the weekend since Friday's edition. In environment, a World Economic Forum report on water, EVs overtaking combustion in Europe and the affordable electric Twingo; in design, a brass matcha maker, dessert-inspired lamps and a forearm that becomes a trackpad; in AI, the models' language gap, DeepSeek's safety test and humanoids heading home; in society, schools switching off AI in search and lonelier work.",
+    "sections": [
+      {
+        "heading": "Environment, water and electric mobility",
+        "items": [
+          {
+            "headline": "World Economic Forum urges the water industry to move from readiness to response",
+            "body": "A report produced with Acea and the University of Cambridge surveyed about 350 professionals, suppliers and regulators in 53 countries and sets out 12 actions across four pillars, building on an estimated €6.5 trillion water infrastructure financing gap.",
+            "source": "World Economic Forum",
+            "url": "https://www.weforum.org/publications/from-readiness-to-response-accelerating-transformation-of-the-global-water-industry",
+            "image": "https://assets.weforum.org/cms/images/reports/8245/1e5726592394_489590-thumbnail-cover-landscape-16x9.png"
+          },
+          {
+            "headline": "Electric cars beat petrol and diesel combined in the EU by almost 70,000",
+            "body": "The EU registered 279,799 battery-electric cars in October (up 61.4%), while petrol and diesel each fell about 30%, according to ACEA; hybrids still lead the market and combustion cars remain ahead year to date.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/eu-ev-sales-october-2026-outsold-petrol-diesel-combined",
+            "image": "https://media.thenextweb.com/2026/11/electric-car-charging-station-white-suv.avif"
+          },
+          {
+            "headline": "The Renault Twingo E-Tech is the sub-$20,000 EV America keeps asking for",
+            "body": "In the UK it starts at £14,745 after the grant, with a 27.5 kWh CATL LFP pack and 163 miles of WLTP range; styled in Paris, engineered in Shanghai and built in Slovenia, it is not sold in the US.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/11/29/the-renault-twingo-e-tech-is-the-sub-20000-ev-america-keeps-asking-for/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/662369/renault_twingo_etech_1.jpeg"
+          }
+        ]
+      },
+      {
+        "heading": "Product design and objects",
+        "items": [
+          {
+            "headline": "The REN matcha maker swaps wrist flicks for a brass knob",
+            "body": "Weber Workshops' hand-powered device turns a stainless steel whisk and uses a wool felt press to push the powder through a screen; it costs $325 and stands just under four inches tall.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/11/30/the-ren-matcha-maker-swaps-wrist-flicks-for-a-brass-knob/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/the-ren-matcha-maker-swaps-wrist-flicks-for-a-brass-knob/weber-worskhop-ren-matcha-maker-11.jpg"
+          },
+          {
+            "headline": "Chubby table lamps borrow from dessert without the kitsch",
+            "body": "Decadent Studio's Monobite lamps are made to order in Galicia, cost €240 each and take a replaceable E27 LED bulb, in versions such as Cotton Candy and Cherry Pie.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/11/30/chubby-table-lamps-borrow-from-dessert-without-the-kitsch/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/chubby-table-lamps-borrow-from-dessert-without-the-kitsch/chubby-0.jpg"
+          },
+          {
+            "headline": "The Memory Holder calendar concept gives each month a pocket",
+            "body": "Kangpyo Hong prints each month on a paper folder for tickets and photos, kept upright in a clear case with staggered numbered tabs.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/11/30/the-memory-holder-calendar-concept-gives-each-month-a-pocket/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/the-memory-holder-calendar-concept-gives-each-month-a-pocket/memory-holder-paper-type-calendar-concept-12.jpg"
+          },
+          {
+            "headline": "A clock concept quietly marks time with a falling band of light",
+            "body": "Anita Nobakht's Sip Sec has a polycarbonate shell, an LED grid and USB-C charging; its light shifts from about 2700 K in the morning to 2200 K at night.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/11/29/a-clock-concept-quietly-marks-time-with-a-falling-band-of-light/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/a-clock-concept-quietly-marks-time-with-a-falling-band-of-light/sip-sec-01.jpg"
+          },
+          {
+            "headline": "Is America ready for smart toilets? Kohler thinks so",
+            "body": "The Cleana Reset seat closes itself using a battery-free hinge; the Dekoda add-on, with optical spectroscopy sensors, costs about $800, and the lack of an outlet near the toilet is a hurdle in North America.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91646566/is-america-ready-for-smart-toilets-kohler-thinks-so",
+            "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-91646566-kohler-toilet-smart-features.jpg"
+          },
+          {
+            "headline": "Researchers turn your arm into a smartwatch trackpad",
+            "body": "NC State's EpiPad uses a wrist-worn millimeter-wave radar to read finger presses on the forearm, with a 4 x 5 mm sensor array and components estimated at under $10.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146018/Researchers-Figure-Out-How-to-Turn-Your-Arm-Into-a-Smartwatch-Trackpad",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858326_lead_400_146018_.jpg"
+          },
+          {
+            "headline": "Australian DIYer creates a road-legal replica of Tim Burton's 1989 Batmobile",
+            "body": "Zac Mihajlovic spent about two years on it, with a chassis built alongside his grandfather and 15% to 30% original film-car parts; the article says it has raised over $1 million for charity.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/11/29/australian-diyer-creates-a-road-legal-replica-of-tim-burtons-1989-batmobile/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/australian-diyer-creates-a-road-legal-replica-of-tim-burtons-1989-batmobile/DIY-Batmobile-2.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "AI, robotics and infrastructure",
+        "items": [
+          {
+            "headline": "Is your company falling victim to the AI language gap?",
+            "body": "Smartling tested the two newest models from OpenAI, Google and Anthropic in seven languages against human translations: Swedish was among the most accurate, Hindi, Estonian and Thai among the least; the advice is to test each language separately.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91642893/is-your-company-falling-victim-to-the-ai-language-gap",
+            "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-91642893-AI-language-gap.jpg"
+          },
+          {
+            "headline": "AI's next great opportunity is in the physical world",
+            "body": "An opinion piece argues AI is moving into hardware, vehicles and energy, citing Anthropic's roughly $900 billion compute commitment and Base Power's $1 billion raise; it also notes the C grade for US infrastructure and a $3.7 trillion investment gap.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91645929/ais-next-great-opportunity-is-in-the-physical-world",
+            "image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-1-91645929-the-next-generation-of-ai-startups-is-betting-on-atoms-not-bits.jpg"
+          },
+          {
+            "headline": "DeepSeek pays for an outside test of whether V4 Pro could escape human control",
+            "body": "The evaluation was run by Concordia AI, a Beijing-based AI safety consultancy, and published on Wednesday; according to the report, the model showed limited capability in the test.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control",
+            "image": "https://media.thenextweb.com/2026/11/deepseek-app-new-chat-screen-smartphone-1920.avif"
+          },
+          {
+            "headline": "Xpeng says its Iron humanoid could be doing chores in one or two years",
+            "body": "The Chinese EV maker starts mass production in January 2027, training the robot first as a store assistant; it targets tens of thousands of sales next year at a car-like price.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/xpeng-iron-humanoid-mass-production-homes-2027",
+            "image": "https://media.thenextweb.com/2026/11/xpeng-robot-lineup-iron-humanoid.avif"
+          },
+          {
+            "headline": "NEURA plans a robot training gym in Spain with Aragón's government",
+            "body": "The German firm signed an MoU with the Government of Aragón and agri-food group Costa Group to open a NEURA Gym by mid-2027, with a double-digit-million-euro investment and a zone for testing robots in actual work settings.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/neura-robotics-gym-aragon-spain-costa-group",
+            "image": "https://media.thenextweb.com/2026/11/neura-robotics-aragon-costa-group-mou-signing.avif"
+          },
+          {
+            "headline": "OpenAI countersues Apple, accusing it of pressuring suppliers",
+            "body": "According to Bloomberg, OpenAI accuses Apple of pressuring suppliers not to work on its devices and of using broad employment agreements to stop engineers from joining; Apple had sued OpenAI in July over hardware trade secrets.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/openai-countersues-apple-suppliers-pressure-devices",
+            "image": "https://media.thenextweb.com/2026/10/openai-about-page-laptop-screen-close-up.avif"
+          }
+        ]
+      },
+      {
+        "heading": "Work, education and consumption",
+        "items": [
+          {
+            "headline": "Los Angeles schools switch off Google's AI Overviews on student laptops",
+            "body": "Los Angeles Unified, the second-largest US school district, disabled AI Overviews in search, according to AP; Google says schools that turn off AI entirely will lose search, and some districts are weighing alternatives.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/la-schools-disable-google-ai-overviews-search-standoff",
+            "image": "https://media.thenextweb.com/2026/11/ai-chip-circuit-board-concept.avif"
+          },
+          {
+            "headline": "AI is making work lonelier: 4 ways to reconnect with coworkers",
+            "body": "The article cites surveys linking AI use to weaker workplace connection and suggests four steps: prioritize in-person or camera-on time, use AI selectively, invest in relationships and change settings to meet new people.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91647707/ai-is-making-work-lonelier-here-are-4-ways-to-reconnect-with-your-coworkers"
+          },
+          {
+            "headline": "About 40% of Instacart couriers also work for DoorDash, Gridwise data show",
+            "body": "Third-quarter Gridwise data show the overlap between the platforms, which are merging: DoorDash agreed to buy Instacart for about $17bn, pending regulatory approval.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/about-40-of-instacart-couriers-also-work-for-doordash-gridwise-data-show",
+            "image": "https://media.thenextweb.com/2026/10/doordash-courier-ebike-new-york-street-cropped.avif"
+          },
+          {
+            "headline": "Beware these 3 holiday shopping scams",
+            "body": "The piece covers gift-card draining, cloned shops promoted through social media ads and fake FedEx, UPS or DHL delivery texts, with ways to avoid each one.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91638331/beware-these-3-holiday-shopping-scams-gift-card-drain-social-media-fake-website-fedex-ups-dhl-shipping"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-11-27",
     "date": "2026-11-27",
     "displayDate": "11/27/2026",
