@@ -15,6 +15,222 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-01",
+    "date": "2026-12-01",
+    "displayDate": "12/01/2026",
+    "weekday": "Tuesday",
+    "tag": "TUESDAY",
+    "edition": "12/01/2026",
+    "cover": "https://www.yankodesign.com/images/design_news/2026/11/karoo-adventure-camper-trailer-fits-a-family-bedroom-home-theater-and-kitchen-into-17-feet/Karoo-Adventure-Camper-6.jpg",
+    "intro": "Overview of the last 24 hours in design, AI, environment and society. In environment, Congo suspends cobalt exports, a utility hands out home batteries and a Japanese sheet brings tree-like shade to jobsites; in design, a more human exoskeleton, a tool vest and objects by Agneya Kulkarni; in housing, a tiny house and a family camper trailer; in AI, a theoretical attack on post-quantum encryption, safety tests for robots and Samsung's humanoid; in society, Iceland's paternity leave and the junior career ladder under pressure from AI.",
+    "sections": [
+      {
+        "heading": "Environment, energy and materials",
+        "items": [
+          {
+            "headline": "Congo suspends cobalt exports, the metal in phone and EV batteries",
+            "body": "The country's strategic minerals regulator, which oversees roughly 75% of the world's cobalt, suspended exports from mining operations from November 30 until further notice, citing a steep price decline this year; export limits will be revised to match demand.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91649761/worlds-biggest-producer-cobalt-just-suspended-exports-mineral-used-smartphones",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/11/AP26334390863368.jpg"
+          },
+          {
+            "headline": "A utility is giving low-income customers free home batteries",
+            "body": "In Fall River, Massachusetts, National Grid's BackupBattery+ pilot with Haven Energy will install 45 kWh batteries in 125 homes starting next spring; the utility covers about half the cost, a state program pays the rest, and participants earn $150 a year for letting it tap the battery at peak times.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91648908/why-this-utility-is-helping-customers-get-free-home-batteries",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-1-91648908-free-home-batteries.jpg"
+          },
+          {
+            "headline": "Reonic raises €40M to put AI agents to work for solar and heat pump installers",
+            "body": "The German startup closed a Series B led by Lazard Elaia Capital, with Acton Capital and Rabo Investments, bringing total funding to €57M; its agents serve firms that install solar panels, heat pumps and batteries.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers",
+            "image": "https://media.thenextweb.com/2026/11/reonic-founders-menzinger-schneider-sill.avif"
+          },
+          {
+            "headline": "A Japanese sheet mimics the shade of a tree to protect workers from heat",
+            "body": "Polus Group's Slit-Cool has an aluminum-coated base and a slit, blind-like structure that releases wind and heat, cutting ground temperature by about 20°C (36°F); it was inspired by the blue tarps workers improvise on jobsites, and there are no commercialization plans yet.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146040/The-Shade-of-a-Tree-in-Sheet-Form",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858580_lead_400_146040_.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Product design and objects",
+        "items": [
+          {
+            "headline": "Alessandro Stabile redesigns an industrial exoskeleton to feel more human",
+            "body": "Over three years with the Istituto Italiano di Tecnologia for INAIL, Italy's workplace injury insurer, the designer kept the XoTrunk Vest's rigid aluminum parts to a minimum and used breathable mesh in the soft parts; no production plans have been announced.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146043/Industrial-Design-Case-Study-Alessandro-Stabiles-More-Humanist-Exoskeleton",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858603_lead_400_146043_.jpg"
+          },
+          {
+            "headline": "A German tool vest moves the load from the waist to the shoulders",
+            "body": "Strauss's Tool Vest, sold as a wearable toolbox, costs $90, comes in five sizes, has adjustable sides and shoulders and its own belt loops.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146035/From-Germany-a-Tool-Vest-Rather-Than-a-Tool-Belt",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858547_lead_400_146035_.jpg"
+          },
+          {
+            "headline": "GlowHint's folding keyboard gives your editing timeline its own screen",
+            "body": "It has a 12.8-inch 3840 x 1600 touchscreen, a hub with SD, microSD, four USB-A, two USB-C and HDMI, and an aluminum body about 0.84 inches thick folded; on Kickstarter it costs $389 (list $789) and has raised over $53,000.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/11/30/glowhints-folding-keyboard-gives-your-editing-timeline-its-own-screen/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/glowhints-folding-keyboard-gives-your-editing-timeline-its-own-screen/GlowHint.jpg"
+          },
+          {
+            "headline": "XIR-O imagines a field recorder with an AI button",
+            "body": "A concept render by 3D artist Reza Gholipour, with UI by Alidoost: a bare aluminum body, a knurled knob and an orange AI button that picks between transcription and language models; it is not a product for sale.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/11/30/if-teenage-engineering-made-a-dictaphone-meet-the-xir-o-ai-field-recorder/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/auto-draft/xiro_ai_field_recorder_1.jpeg"
+          },
+          {
+            "headline": "A candle lantern's hidden timer tells you to snuff the flame",
+            "body": "A concept by Agneya Kulkarni from RIT's Metaproject 16, sponsored by Gardall Safe: a mechanical kitchen timer rings when time is up and an iris shutter on top snuffs the flame; it has not gone into production.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/01/a-candle-lanterns-hidden-timer-tells-you-to-snuff-the-flame/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/a-candle-lanterns-hidden-timer-tells-you-to-snuff-the-flame/candle-lantern-05.jpg"
+          },
+          {
+            "headline": "Olio bookends light up book spines without a separate lamp",
+            "body": "Also by Agneya Kulkarni, the prototype has a narrow light at each end that grazes the spines and a T-shaped bracket that keeps books upright; it was selected for the 2026 Vignelli Impact exhibition.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/11/30/olio-bookends-light-up-book-spines-without-a-separate-lamp/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/olio-bookends-light-up-book-spines-without-a-separate-lamp/olio-01.jpg"
+          },
+          {
+            "headline": "Oku turns a backward necklace into a posture tracker",
+            "body": "OkuSense's pendant, designed by Snir Lukov, sits between the shoulder blades and logs posture changes to an iPhone app with no subscription; it costs $179 at launch and calibrates after eight seconds of sitting upright.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/01/oku-turns-a-backward-necklace-into-a-posture-tracker/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/oku-turns-a-backward-necklace-into-a-posture-tracker/okusense-oku-posture-wearable-device-08.jpg"
+          },
+          {
+            "headline": "Apple unveils five (RED) special editions for World AIDS Day",
+            "body": "The partnership turns 20 with red versions of the HomePod mini 2, Apple Watch Series 12, AirTag, AirPods Pro 3 and AirPods Max 2; part of sales goes to the Global Fund, with no per-item amount disclosed.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/01/apple-unveils-five-red-special-editions-for-world-aids-day/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/apple-unveils-five-red-special-editions-for-world-aids-day/apple-red-0.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Housing and mobility",
+        "items": [
+          {
+            "headline": "The Coda tiny house fits two bedrooms on one level at opposite ends",
+            "body": "From Australia's Removed Tiny Homes, it offers 376 sq ft on a three-axle trailer (36 x 10.5 ft) with a gabled roof and skylight; prices run from about $86,800 for the shell to about $137,900 finished.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/11/30/this-tiny-house-fits-two-bedrooms-on-one-level-by-putting-them-at-opposite-ends/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/coda/coda_yanko_design_01.jpg"
+          },
+          {
+            "headline": "Karoo's Finnish camper trailer fits a family bedroom, home theater and kitchen into 17 feet",
+            "body": "It has seats that become a double bed, a kids' bunk, a ceiling projection screen, a slide-out kitchen, a 2.5 kWh Victron LFP battery (up to 5 kWh) and a 20-liter water tank; preorders start at €38,704, with deliveries likely in 2027.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/11/30/karoo-adventure-camper-trailer-fits-a-family-bedroom-home-theater-and-kitchen-into-17-feet/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/karoo-adventure-camper-trailer-fits-a-family-bedroom-home-theater-and-kitchen-into-17-feet/Karoo-Adventure-Camper-6.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Graphic design and visual culture",
+        "items": [
+          {
+            "headline": "Fluoro's refresh of Young Barbican brings neo-kitsch to 16-29 year olds",
+            "body": "The free membership scheme offers £6 tickets; the campaign uses saturated colors, sale-sign typography and the line \"come as you are\", plus a film that tours the brutalist building.",
+            "source": "It's Nice That",
+            "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+            "image": "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-9.png?class=w1440"
+          },
+          {
+            "headline": "An 804-page book documents 150 years of Iranian graphic design",
+            "body": "The History of Iranian Graphic Design: A Visual Encyclopedia, 1871-2021, edited by Majid Abbasi, former editor of Neshan magazine, gathers more than 4,000 images in a bilingual edition and took about six years.",
+            "source": "It's Nice That",
+            "url": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
+            "image": "https://m.itsnicethat.com/original_images/HERO_Hgh3jgb.png?class=w1440"
+          }
+        ]
+      },
+      {
+        "heading": "AI, security and robotics",
+        "items": [
+          {
+            "headline": "Anthropic says Claude found a theoretical attack on post-quantum encryption",
+            "body": "Four papers published late Monday describe a quantum algorithm targeting the math behind ML-KEM and ML-DSA, the US post-quantum standards; the attack is theoretical.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption",
+            "image": "https://media.thenextweb.com/2026/12/anthropic-logo-phone-screen.avif"
+          },
+          {
+            "headline": "SafeWorld and Nvidia launch a public safety benchmark for AI-powered robots",
+            "body": "The Palo Alto startup, which tests robots in simulation, unveiled with Nvidia what they call the first public safety test for AI-powered robots at Nvidia's GTC conference in Washington.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/safeworld-nvidia-robot-safety-benchmark",
+            "image": "https://media.thenextweb.com/2026/12/nvidia-safeworld-logos-robot-simulation.avif"
+          },
+          {
+            "headline": "AWS launches Project C2 to catch software bugs AI models miss",
+            "body": "Unveiled at re:Invent in Las Vegas, it pairs large language models with automated reasoning to find flaws that human reviewers and AI coding tools miss.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/aws-project-c2-ai-bug-finder",
+            "image": "https://media.thenextweb.com/2026/12/abstract-browser-windows-data-shield-illustration.avif"
+          },
+          {
+            "headline": "Samsung plans to unveil its first humanoid robot at CES in January",
+            "body": "Per Reuters, a prototype was shown to the board last week; the robot targets factory work, with a production line planned in Gumi, South Korea, and a goal of AI-driven factories by 2030.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/samsung-humanoid-robot-ces-2027-board-demo",
+            "image": "https://media.thenextweb.com/2026/10/samsung-illuminated-logo-store-facade.avif"
+          },
+          {
+            "headline": "Canadian government hit by AI-enabled hackers, may take sites offline",
+            "body": "The federal government said Monday it found unauthorized activity in its networks over several weeks, apparently from malicious hackers using AI-enabled tools.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/canada-ai-enabled-cyberattack-government-networks",
+            "image": "https://media.thenextweb.com/2026/12/canadian-flags-city-office-buildings.avif"
+          },
+          {
+            "headline": "Google adds a new way to opt out of its AI training programs",
+            "body": "The new option lets users keep their search history without handing Google more data for AI training.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+            "image": "https://www.engadget.com/img/gallery/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/l-intro-1796072158.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Work, family and society",
+        "items": [
+          {
+            "headline": "Iceland made paternity leave the default",
+            "body": "The 2000 reform gave three months to each parent plus three to share, paid at 80% of salary; since 2021 each parent gets six months, with six weeks transferable. Before, only 0.2% to 0.4% of fathers took leave, and the piece argues the US should copy the model.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91643976/iceland-made-paternity-leave-the-default",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/11/p-1-91643976-Work-Life-CN-M-suite-Iceland-made-paternity-leave-the-default.jpg"
+          },
+          {
+            "headline": "The 10x architect and the vanishing junior: how AI is breaking the software career ladder",
+            "body": "An opinion piece cites a Stanford finding that employment for 22-to-25-year-olds in highly AI-exposed jobs is about 19% below expectations, and warns that cutting entry-level roles threatens the pipeline of future senior engineers.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91642965/the-10x-architect-and-the-vanishing-junior-how-ai-is-breaking-the-software-career-ladder-technology-ai-hiring"
+          },
+          {
+            "headline": "AI agents want to cut out the middleman, but they still need one",
+            "body": "At Dubai Future Week, an AI agent recovered almost $300 from a wrongful telecom charge; Dubai's AI Seal found that of nearly 2,000 companies claiming to be AI firms, only about 800 checked out, and no independent verifier for agents exists yet.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91647480/ai-agents-cut-out-the-middleman-but-they-still-need-one",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-1-91647480-Tech-CN-AI-agents-want-to-cut-out-the-middleman-but-they-still-need-one.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-11-30",
     "date": "2026-11-30",
     "displayDate": "11/30/2026",
