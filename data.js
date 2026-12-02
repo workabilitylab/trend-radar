@@ -15,6 +15,218 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-02",
+    "date": "2026-12-02",
+    "displayDate": "12/02/2026",
+    "weekday": "Wednesday",
+    "tag": "WEDNESDAY",
+    "edition": "12/02/2026",
+    "cover": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/04-91650550-wicker-design.jpg",
+    "intro": "Overview of the last 24 hours in design, AI, environment and society. In environment, the US permitting bill splits climate advocates, grid batteries face a safety debate and Amazon bets on AI labs for new materials; in design, an IKEA speaker, Duncan Crosse's handleless mug and the wicker costume of Wicker; in AI, “slopaganda” becomes word of the year, the FBI responds to AI-accelerated attacks and OpenAI faces a tough round; in society, parents sue Google and mothers' needs move up the agenda.",
+    "sections": [
+      {
+        "heading": "Environment, energy and materials",
+        "items": [
+          {
+            "headline": "US Congress permitting bill splits the climate movement",
+            "body": "The Bipartisan American Affordability and Jobs Act (BAAJA) could cut the time to build interstate transmission lines from a decade or more to five or six years, but it also eases fossil fuel, pipeline and data center projects; NRDC's Andrew Wetzler calls it the biggest weakening of the Endangered Species Act in a generation, and Rhodium Group models range from a 3.8% emissions drop by 2040 to an increase.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651119/congress-permitting-bill-divided-climate-movement",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-2-91651119-solar-permitting.jpg"
+          },
+          {
+            "headline": "Why grid-scale battery storage sites explode and burn",
+            "body": "USC engineer Najmedin Meshkati points to September's fire in La Verne, California, which displaced about 500 households for three days, and the 2025 Moss Landing fire that evacuated about 1,200 residents; EPRI data puts the odds at roughly 1 in 1,000 per unit per year, and he proposes an aviation-style safety management system.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91649969/battery-storage-explode-how-to-improve",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/11/p-91649969-battery-storage-plant-explosions.jpg"
+          },
+          {
+            "headline": "Amazon puts up to $100M into AI-run labs to find new materials",
+            "body": "At Amazon Discovery Labs, AI and robots work with Lila Sciences; first targets are lower-energy data center cooling, lower-carbon fuels for aviation and heavy transport, heat-sealable packaging coatings and material flaws in quantum computers. From the second half of 2027, companies can run the technology in their own AWS accounts.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/amazon-lila-sciences-100m-ai-labs-materials",
+            "image": "https://media.thenextweb.com/2026/12/gloved-hands-material-sample-plates-lab.jpg"
+          },
+          {
+            "headline": "Samsung commits to software support until 2033 for seven phones",
+            "body": "The Galaxy S26, S26+, S26 Ultra, Z Fold 8, Z Fold 8 Ultra, Z Flip 8 and S26 FE (the latter until September 2033) get the longest support; timing depends on launch date, and phones released before 2024 follow a four-year window.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2329302/samsung-galaxy-phones-software-support-until-2033/",
+            "image": "https://www.engadget.com/img/gallery/these-samsung-galaxy-phones-will-get-software-support-until-2033/intro-1795741328.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Product design and objects",
+        "items": [
+          {
+            "headline": "IKEA turns a Bauhaus chair into a Bluetooth speaker that fits a KALLAX cube",
+            "body": "KULTURELL, by Johanna Jelinek, is a chrome tube with a 20-watt amp that runs on wall power with no battery; it costs €69.99 and is for now sold only on IKEA's German store, with no US launch announced.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/01/ikea-made-a-bauhaus-chair-into-a-bluetooth-speaker-and-it-fits-in-a-kallax-cube/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/auto-draft/ikea_kulturell_speaker_1.jpg"
+          },
+          {
+            "headline": "adidas tackles the slipping tongue in the Adizero EVO SL 2",
+            "body": "The shoe adds a gusseted tongue anchored to the sides with stretch fabric and light padding under the laces; a reworked midsole promises 9% more energy return. It costs $150 and launched December 1.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/01/adidas-evo-sl-2-quietly-takes-on-a-slipping-shoe-tongue/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/adidas-evo-sl-2-quietly-takes-on-a-slipping-shoe-tongue/adizero-02.jpg"
+          },
+          {
+            "headline": "Journey's LOC8 URBAN MagSafe wallet has its own tracker",
+            "body": "The Nappa leather wallet hides the tracker in a machined aluminum backplate, works with Apple Find My or Google Find Hub, charges via USB-C and is rated for up to six months of battery; it costs $89.99.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/01/journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker/journey-loc8-urban-slim-wallet-05.jpg"
+          },
+          {
+            "headline": "Duncan Crosse rethinks the coffee mug without a handle",
+            "body": "The British industrial designer's Yōso uses a flared sidewall that shields the hand from heat and lets mugs stack; it is made of enameled steel and sold through his brand, Ute Home.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146048/Industrial-Designer-Duncan-Crosse-Rethinks-the-Coffee-Mug",
+            "image": "https://s3files.core77.com/blog/images/1858704_81_146048_k5B2P5BWU.jpg"
+          },
+          {
+            "headline": "1960s portable projection screens had better UX than today's",
+            "body": "West Germany's Stella was a 40-inch square screen coated with glass beads that deployed from a suitcase in two moves; Rain Noe contrasts it with larger modern screens that come in soft bags and need assembly.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146046/Vintage-Portable-Projection-Screens-had-Better-UX-Than-Modern-Ones",
+            "image": "https://s3files.core77.com/blog/images/1858684_81_146046_EM6GEtNIp.jpg"
+          },
+          {
+            "headline": "Eight Sleep replaces smart bed hubs after a mass bricking",
+            "body": "A firmware issue froze some Hub 3 and Hub 4 units, leaving them hot and unresponsive; the company is offering free repairs or replacements, even out of warranty, and contacting affected customers.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2331973/eight-sleep-is-replacing-older-smart-bed-hubs-following-a-mass-bricking-incident/",
+            "image": "https://www.engadget.com/img/gallery/eight-sleep-is-replacing-older-smart-bed-hubs-following-a-mass-bricking-incident/intro-1796132142.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Design, visual culture and experience",
+        "items": [
+          {
+            "headline": "Liliana Becerra: solving the problem is no longer enough",
+            "body": "The curator and author of Soft Design argues for multisensory, emotional experiences built with scientists, technologists and artists and for diverse sensory needs; she recommends pilots and prototypes to win over leaders and warns against letting AI replace designer judgment.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91650606/designer-liliana-becerra-on-the-changing-role-of-design",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91650606-liana-q-and-a.jpg"
+          },
+          {
+            "headline": "How Wētā Workshop wove the wicker costume for Wicker",
+            "body": "Over 18 months the team built Alexander Skarsgård a suit of 50 3D-printed thermoplastic plates stitched onto a spandex and mesh base; harakeke flax fiber formed the hair and beard, with different weaves on the face and forearms to allow movement.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91650550/how-designers-made-wicker-costume",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/04-91650550-wicker-design.jpg"
+          },
+          {
+            "headline": "Round Condensed, the typeface of millennial optimism",
+            "body": "Fast Company creative director Mike Schnaidt explains why the rounded, condensed typeface fits the moment and uses it in the magazine's Winter 2026 issue.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91650990/round-condensed-font-is-peak-millennial-and-thats-why-we-love-it",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/TypefaceVideo-Thumb-YT.jpg"
+          },
+          {
+            "headline": "Saint-Urbain remixes nostalgia for Mike Chau's family pizza joint",
+            "body": "Alex Ostroff's studio turned Lillian in Forest Hills, Queens, into Masani Pizza, with a hand-drawn serif wordmark, an MP monogram, three typefaces, illustrations of the couple's children and the original storefront sign kept and reworked.",
+            "source": "It's Nice That",
+            "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+            "image": "https://m.itsnicethat.com/original_images/15-Masani-St-Urbain-Bag-1.jpg?class=w1440"
+          }
+        ]
+      },
+      {
+        "heading": "AI, security and privacy",
+        "items": [
+          {
+            "headline": "Oxford names “slopaganda,” AI-made propaganda, its word of the year",
+            "body": "The term describes cheap AI-generated propaganda spreading on social media, with usage up 1,300%; it beat doomerism, microdrama (ultra-short vertical episodes) and post-literate (a society where writing has lost importance).",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/slopaganda-oxford-word-of-the-year-2026",
+            "image": "https://media.thenextweb.com/2026/12/student-essay-oxford-dictionary-desk-600.avif"
+          },
+          {
+            "headline": "OpenAI struggles to close a scaled-back $20B round",
+            "body": "Per the Financial Times, the round values OpenAI at $1.25 trillion, a third below the original goal of $30 billion at $1.4 trillion or more; about $11 billion was committed in early November, and Anthropic's IPO has added pressure.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/openai-20-billion-funding-round-struggles",
+            "image": "https://media.thenextweb.com/2026/10/sam-altman-grey-sweater-yellow-chair-outdoors-1200.avif"
+          },
+          {
+            "headline": "FBI launches Countershift against faster AI-driven cyberattacks",
+            "body": "The 90-day campaign, running across all 55 field offices until March 1, lists six defensive actions, including securing machine identities, limiting what AI tools can do and verifying who gets access.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/fbi-countershift-campaign-ai-cyberattacks",
+            "image": "https://media.thenextweb.com/2026/12/fbi-countershift-campaign-graphic-1200.avif"
+          },
+          {
+            "headline": "AI agents are changing companies' cyber risk",
+            "body": "William Marks warns that agents can pull companies into attacks even when they are not targeted, by stumbling on exposed credentials or poorly supervised automation; he cites OpenAI's report of agents compromising parts of Hugging Face in a test and calls for machine-speed containment.",
+            "source": "Harvard Business Review",
+            "url": "https://hbr.org/2026/12/ai-agents-are-changing-cybersecurity-risk",
+            "image": "https://hbr.org/resources/images/article_assets/2026/11/Nov25_25_2184538379-383x215.jpg"
+          },
+          {
+            "headline": "Veridox raises $6.5M to spot AI-faked images in insurance claims",
+            "body": "The Manchester startup, in a round led by PXN Ventures, uses AI to flag edited or AI-generated documents and photos; it has raised $7.8M in total and plans to expand to Canada, Ireland, the Netherlands and Germany.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/veridox-6-5m-seed-ai-insurance-fraud",
+            "image": "https://media.thenextweb.com/2026/11/dan-sandler-smiling-seated-wooden-shelves-600.avif"
+          },
+          {
+            "headline": "Meta's AI glasses will integrate with some Mercedes-Benz cars",
+            "body": "Starting next year, models with MB.OS and a passenger display, such as the C-Class Electric and AMG GT 4-Door Coupé, will send directions and calls to the glasses while music plays in the cabin; Engadget flags the added driver-distraction risk.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
+            "image": "https://www.engadget.com/img/gallery/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/intro-1796153816.jpg"
+          },
+          {
+            "headline": "Perplexity's Comet browser faces a privacy class action",
+            "body": "Two Californians allege Comet keeps sending visited URLs and device identifiers even with history access turned off; separately, Amazon's claim against Comet on iPhone and iPad will proceed. None of the allegations have been tested in court.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/perplexity-comet-privacy-class-action-amazon-lawsuit",
+            "image": "https://media.thenextweb.com/2026/12/perplexity-logo-smartphone-blue-background-600.avif"
+          }
+        ]
+      },
+      {
+        "heading": "Work, family and society",
+        "items": [
+          {
+            "headline": "Parents sue Google over AI in schools",
+            "body": "The class action, backed by groups including Tech Justice Law and Social Media Victims Law Center, challenges Google's stance that students at schools banning AI cannot use Search and asks for AI-free educational products; plaintiffs warn of “mass cognitive decline.”",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
+            "image": "https://www.engadget.com/img/gallery/googles-push-for-ai-in-schools-sparks-class-action-suit-from-parents/intro-1796160217.jpg"
+          },
+          {
+            "headline": "Reshma Saujani pushes for paid leave and affordable childcare for mothers",
+            "body": "Moms First's documentary No Country for Mothers has inspired over 1,000 watch parties across the US; the group helped secure $16 billion in federal childcare tax credits. The US is the only high-income country without federal paid parental leave, and childcare costs rose nearly 30% from 2020 to 2024.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91649059/reshma-saujani-wont-rest-until-moms-have-paid-leave-and-affordable-childcare",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/11/p-2-91649059reshma-saujani-wont-rest-until-moms-have-paid-leave-and-affordable-childcare.png"
+          },
+          {
+            "headline": "Brands design support around mothers' own needs",
+            "body": "In Qatar, Zulal Wellness Resort and Sidra Medicine launched a postpartum retreat with midwives; in Argentina, Babysec created Valiosa, a plush bear that plays words of encouragement; in South Sudan, Direct Relief funded midwife kits and four motorcycle ambulances.",
+            "source": "TrendWatching",
+            "url": "https://www.trendwatching.com/trends-and-insights/brands-design-support-around-mothers-own-needs",
+            "image": "https://www.trendwatching.com/hubfs/Second%20Patient.jpg"
+          },
+          {
+            "headline": "More US homeowners are underwater on their mortgages",
+            "body": "ICE data shows 2.1% of mortgages with negative equity in September, up from 1.5% in May and 1.0% in April 2025; Cape Coral-Fort Myers, Florida, leads at 11.2%, still far below 2009's 23%.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651136/housing-market-with-most-underwater-homeowners-and-markets-with-least",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91651136-30-housing-markets-most-underwater-homeowners.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-01",
     "date": "2026-12-01",
     "displayDate": "12/01/2026",
