@@ -15,6 +15,217 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-03",
+    "date": "2026-12-03",
+    "displayDate": "12/03/2026",
+    "weekday": "Thursday",
+    "tag": "THURSDAY",
+    "edition": "12/03/2026",
+    "cover": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858864_lead_400_146063_.jpeg",
+    "intro": "Overview of the last 24 hours in design, AI, environment and society. In environment, November runs more than 2°C above preindustrial levels, Amazon pays $20 million over improper waste disposal and chairs are made from discarded plastic and rejected barrel staves; in design, HBR warns about design budget cuts made in AI's name, Spotify Wrapped bets on interaction and a writing device concept lets AI wait to be asked; in AI, the EU bans nudification apps, Meta penalizes unlabeled synthetic content and tech giants back the move to post-quantum cryptography; in society, AI speeds up individuals but slows teams, and the US housing market favors buyers without becoming more affordable.",
+    "sections": [
+      {
+        "heading": "Environment, energy and materials",
+        "items": [
+          {
+            "headline": "November 2026 runs 2.05°C above the preindustrial average",
+            "body": "Preliminary Copernicus data show the hottest November on record and the longest streak of days above 2°C, peaking at 2.3°C on November 28; fossil fuel emissions combined with a very strong El Niño explain the jump, although the 30-year average stays at 1.4°C and a single month does not mean the Paris Agreement limit has been breached.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold/",
+            "image": "https://www.engadget.com/img/gallery/we-just-crossed-an-ominous-global-warming-threshold/intro-1796230338.jpg"
+          },
+          {
+            "headline": "Amazon pays $20 million to settle California lawsuit over improper waste disposal",
+            "body": "Attorney General Rob Bonta and seven district attorneys cited more than 50 inspections at 25 facilities since 2017 that found improper disposal of batteries, aerosols, electronics and items with customer or drug data; the deal requires annual independent audits for five years and training for staff who handle hazardous waste.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2334256/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash/",
+            "image": "https://www.engadget.com/img/gallery/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash/intro-1796246862.jpg"
+          },
+          {
+            "headline": "Studio Maximum makes chairs from purged plastic and rejected barrel staves",
+            "body": "The French studio's Gravel collection uses the polyethylene a factory discards at the start of each run to guarantee color (100 kg per run, up to 10 tons a month) and, in the wood-legged versions, oak offcuts from a cooperage that would otherwise become firewood.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146063/Maximums-Chairs-Made-from-Purged-Plastic-and-Rejected-Barrel-Staves",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858864_lead_400_146063_.jpeg"
+          },
+          {
+            "headline": "Planet A closes €200 million second fund for European climate deeptech",
+            "body": "The Berlin firm, which runs a lifecycle assessment before every investment, keeps energy, bio-economy, manufacturing and infrastructure and adds space, techbio and critical digital infrastructure; the European Investment Fund joins as a new backer, and cheques go up to €10 million.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/planet-a-raises-e200m-second-fund-for-europes-deeptech-founders",
+            "image": "https://media.thenextweb.com/2026/12/planet-a-partners-blue-sofa-group-portrait.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Design, architecture and objects",
+        "items": [
+          {
+            "headline": "Companies are cutting design budgets to pay for AI, and it is costing them",
+            "body": "Benedict Sheppard shows that among the world's 100 largest companies, those with a senior design leader on the top team fell from about 40 in 2020 to about 24 by mid-2026; he argues that as AI models become commodities, design is what turns technology into products customers value.",
+            "source": "Harvard Business Review",
+            "url": "https://hbr.org/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them",
+            "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_2_2200734685-383x215.jpg"
+          },
+          {
+            "headline": "Spotify Wrapped 2026 swaps AI for interaction and play",
+            "body": "After criticism of the 2024 edition, the campaign uses no AI in its data stories: visuals pulse with the music and respond to touch, albums appear in vinyl boxes, artists as trading cards and the calculations as receipts; the 2025 Wrapped reached more than 300 million users.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91650768/spotify-wrapped-2026-inside-the-design",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_1024/wp-cms-2/2026/12/p-1-91650768-spotify-wrapped.jpg"
+          },
+          {
+            "headline": "Margin, a writing device concept where AI speaks only when asked",
+            "body": "Designed by Junha Kahm, it has a keyboard and a 9.2-inch reflective screen; a wheel opens a side margin with Claude's suggestions, with no button to accept changes, so the writer edits their own text, and a switch turns Wi-Fi off.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/02/margin-is-a-writing-device-concept-that-makes-ai-wait-to-be-asked/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/margin-is-a-writing-device-concept-that-makes-ai-wait-to-be-asked/margin-writing-device-concept-04.jpg"
+          },
+          {
+            "headline": "A campus nap pod for resting without an audience",
+            "body": "NUDU, by Robert-Jan van Embden for Dutch maker BOOZTR and already used at Eindhoven University of Technology, has a mattress, an adjustable curtain and wooden panels that ship flat and slot together without screws or tools; it needs no outlet.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/02/a-campus-nap-pod-for-resting-without-an-audience/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/a-campus-nap-pod-for-resting-without-an-audience/nudu-01.jpg"
+          },
+          {
+            "headline": "Thai factory campus puts production on view and ventilates without air conditioning",
+            "body": "DesireSynthesis designed about 48,400 sq ft across three buildings for manufacturer KJL in Samut Sakhon, with a perforated wall that reveals the labs, wind-catcher-inspired openings that vent warm air and deep pagoda-style roof overhangs.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/02/thailands-kin-campus-refuses-to-hide-the-factory-floor/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/auto-draft/kjl-campus-01.jpg"
+          },
+          {
+            "headline": "An 84-key MIDI piano folds into a 6-inch block",
+            "body": "Denver-based PLIAVO has seven hinged one-octave sections, with hinges between B and C so key spacing is preserved; it offers 128 voices, a 3 W speaker and Bluetooth MIDI, starts at $99 on Kickstarter and is expected to ship in February 2027.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/02/this-84-key-midi-piano-folds-down-to-a-6-inch-block-you-can-carry-in-your-backpack/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/662942/pliavo_foldable_piano_1-296x197.jpeg"
+          },
+          {
+            "headline": "Experimental wooden stool shows off bright red 3D-printed joints",
+            "body": "Shifa Khan combines ordinary dowels and slats with red T-shaped and three-way connectors, exposing the structure instead of hiding it; no price or availability has been announced.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/02/a-wooden-stool-that-refuses-to-hide-its-bright-red-joints/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/a-wooden-stool-that-refuses-to-hide-its-bright-red-joints/scaffolding-stool-01.jpg"
+          },
+          {
+            "headline": "Basque designers experiment with a cast concrete clock",
+            "body": "As a material exploration, Ander Lizaso and Jean Louis Iratzoki made a clock in which a single concrete casting forms bezel and frame and hides the mechanism in a cast compartment; it is not expected to go into production because shipping would be too costly.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146062/Industrial-Designers-Experimenting-With-a-Cast-Concrete-Clock",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858837_lead_400_146062_.jpg"
+          },
+          {
+            "headline": "Unoscra turns the camera obscura into a handheld object",
+            "body": "Japanese studio Shinkogeisha's viewer has no electronics: it uses a mirror and focusing screen like an SLR to show the image from interchangeable lenses; it costs $290 with Nikon F, Pentax K, Contax/Yashica or M42 mounts.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146059/Unoscra-A-Handheld-Camera-Obscura",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858783_lead_400_146059_.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Visual culture and consumption",
+        "items": [
+          {
+            "headline": "LIFE magazine returns as an ad-free print quarterly",
+            "body": "Relaunched by Karlie Kloss's Bedford Media 90 years after its first issue, the magazine runs 248 large-format pages, with creative direction by Richard Turley, photography led by Eve Lyons and about 120 contributors mixing photojournalism, portraiture and conceptual photography.",
+            "source": "It's Nice That",
+            "url": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
+            "image": "https://m.itsnicethat.com/original_images/LIFE_Magazine_ISSUE-01_Mockup_Spread_9.jpg?class=w1440"
+          },
+          {
+            "headline": "Six-minute film captures one of Britain's last shoe factories",
+            "body": "In The Lift Tower, photographer Jack Orton follows a Tricker's shoe in Northampton from moulds to final inspection, with no interviews: the process itself drives camera, editing and sound, in an ASMR-like language.",
+            "source": "It's Nice That",
+            "url": "https://www.itsnicethat.com/articles/jack-orton-the-lift-tower-film-project-021226"
+          },
+          {
+            "headline": "Food and drink brands adapt familiar formats for new markets",
+            "body": "In Brazil, Paviloche spent 18 months adapting 3D-shaped popsicles popular in Asia, and Aperol launched a ready-to-drink Spritz with Binho, a Copacabana mate vendor; in the US, PepsiCo is piloting DRIPS, a customizable soda with syrups, cold foam and boba.",
+            "source": "TrendWatching",
+            "url": "https://www.trendwatching.com/trends-and-insights/food-and-drink-brands-adapt-familiar-formats-for-new-markets",
+            "image": "https://www.trendwatching.com/hubfs/Viral%20Arbitrage.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "AI, security and privacy",
+        "items": [
+          {
+            "headline": "EU bans nudification apps with fines up to €35 million",
+            "body": "Since Wednesday, the AI Act prohibits systems that create intimate images of people without consent or child sexual abuse material, with fines up to 7% of global turnover; mandatory labeling of AI-generated content also takes effect, and the Commission asked Apple, Google and Meta how these apps reach users.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines",
+            "image": "https://media.thenextweb.com/2026/11/european-commission-logo-eu-flag-sign-building-wall.jpg"
+          },
+          {
+            "headline": "Meta will penalize accounts that don't label realistic AI content",
+            "body": "On Facebook and Instagram, unlabeled synthetic images, video and audio that could pass for authentic recordings will no longer be recommended to non-followers, and repeat violations may lead to account restrictions.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+            "image": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/intro-1796166701.jpg"
+          },
+          {
+            "headline": "Tech giants back a faster move to post-quantum cryptography as AI advances",
+            "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle endorsed a joint warning from the NSA, CISA and the US National Cyber Director urging banks and sensitive networks to accelerate the migration; experts see no immediate threat, and the federal deadline runs to 2035.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+            "image": "https://www.engadget.com/img/gallery/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/intro-1796287576.jpg"
+          },
+          {
+            "headline": "Lisbon startup hides personal data before AI reads the text",
+            "body": "Opami Protect swaps names and other details for placeholders, recognizes 159 types of private data in 52 languages and processes everything in the EU; in the company's own benchmark it missed 8.3% of private details versus 59.5% for Google Cloud DLP, with test data open for anyone to rerun.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/opami-protect-private-data-ai-benchmark-lisbon",
+            "image": "https://media.thenextweb.com/2026/12/opami-greg-stoos-founder-cover.jpg"
+          },
+          {
+            "headline": "OpenAI opens its Dots agents to the whole Plus tier",
+            "body": "The proactive, always-on agents reach $20-a-month subscribers, including in Europe and the UK; individual memories of a Dot cannot be deleted, only the whole agent, and a new view will show what each one is monitoring.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+            "image": "https://www.engadget.com/img/gallery/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/intro-1796170664.jpg"
+          },
+          {
+            "headline": "Flock cuts 28% of staff after cities ditch its surveillance cameras",
+            "body": "About 300 local and state governments canceled or declined to renew contracts in 2026 amid criticism of warrantless license plate tracking; the company has more than 120,000 cameras in more than 6,000 communities and promises stronger safeguards against abuse.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
+            "image": "https://www.engadget.com/img/gallery/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/intro-1796247730.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Work, housing and society",
+        "items": [
+          {
+            "headline": "AI makes individuals faster but teams slower",
+            "body": "Psychologist Ron Friedman gathers studies showing AI has added more than 3 hours to the work week and doubled time spent on messaging; in a survey of 1,021 knowledge workers, high-performing teams use AI heavily but report lighter workloads and less workslop because they question when it is worth it.",
+            "source": "Harvard Business Review",
+            "url": "https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower",
+            "image": "https://hbr.org/resources/images/article_assets/2026/11/Nov26_25_1282596364-383x215.jpg"
+          },
+          {
+            "headline": "Amazon makes another round of white-collar cuts before the holidays",
+            "body": "A few hundred roles in human resources and stores were eliminated, according to Reuters; the company has made more than 30,000 layoffs in about a year.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651499/amazon-layoffs-today-jobs-slashed-pre-holidays-white-collar-roles",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91651499-amazon-pre-holiday-layoffs-latest-round-of-job-cuts.jpg"
+          },
+          {
+            "headline": "The 2027 US housing market will be the most buyer-friendly in 13 years, but not more affordable",
+            "body": "Realtor.com forecasts 5% more inventory, prices up only 1.2%, an average 6.9% mortgage rate and homeownership dipping to 64.8%; with rates and prices still high, monthly costs keep pace with income and the housing shortfall tops 4 million homes.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651172/the-2027-housing-market-will-be-the-most-buyer-friendly-in-13-years-theres-just-one-problem",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91651172-The-2027-housing-market-will-be-the-most-buyer-friendly-in-13-years.-Theres-just-one-problem.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-02",
     "date": "2026-12-02",
     "displayDate": "12/02/2026",
