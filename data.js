@@ -15,6 +15,206 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-04",
+    "date": "2026-12-04",
+    "displayDate": "12/04/2026",
+    "weekday": "Friday",
+    "tag": "FRIDAY",
+    "edition": "12/04/2026",
+    "cover": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91651976-el-nino-impacts-through-march.jpg",
+    "intro": "Overview of the last 24 hours in design, AI, environment and society. In environment, the WMO forecasts a record El Niño lasting through March, local opposition has already stalled $170 billion in US data centers and wool felt becomes a lamp dimmed by a zipper; in design, the team that left Apple signs Meta's first AI device, the Frutiger Aero aesthetic returns through Gen Z and a website recommends benches for crying in Barcelona; in AI, DoorDash confirms an AI-assisted breach and a Danish model estimates death risk from a photo; in society, Macron urges companies to keep hiring young people, workers with more autonomy feel better and the hidden cost of family caregiving comes into focus.",
+    "sections": [
+      {
+        "heading": "Environment, energy and materials",
+        "items": [
+          {
+            "headline": "WMO sees \"near-100% certainty\" the record El Niño lasts through March 2027",
+            "body": "It is the first time the World Meteorological Organization has issued a forecast with that level of certainty; the peak should come in December or January, with the equatorial Pacific up to 3.6°C above normal, above-average temperatures across nearly all land areas and shifting rainfall bringing floods to some regions and drought to others, after flooding in Los Angeles and fires in the Amazon.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651976/el-nino-when-peak-how-long-last-new-meteorologist-predictions",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91651976-el-nino-impacts-through-march.jpg"
+          },
+          {
+            "headline": "Community opposition has already stalled 46 AI data center projects in the US",
+            "body": "According to the International Data Center Authority, between January 2024 and May 2026 projects in 20 states, totaling more than $170 billion in announced investment, were blocked, withdrawn or stalled; the group's CEO, Mehdi Paryavi, argues for judging each case by its local impact instead of blanket approvals.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91643385",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91643385-the-data-center-backlash-was-trump-wrong-to-support-a-blanket-approval-of-data-centers-ai-technology-data-centers.jpg"
+          },
+          {
+            "headline": "Wool felt lamps use a zipper instead of a dimmer",
+            "body": "The Kilim Lights collection by Budapest studio Co&Co Designcommunication, made with Hungarian manufacturer Multifelt, has thick felt shades: opening the zipper lets more light out, closing it softens the glow, with no app or extra electronics.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/03/a-zipper-dims-these-wool-lamps-without-an-app/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/a-zipper-dims-these-wool-lamps-without-an-app/kilim-lights-08.jpg"
+          },
+          {
+            "headline": "Countertop distiller promises fewer plastic jugs in the recycling bin",
+            "body": "VEVOR's continuous distiller turns tap water into distilled water, with a separate tank, an 800W boiler and an optional faucet hookup, producing about 1 liter per hour; the article does not list a price.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/03/tired-of-buying-distilled-water-by-the-jug-vevors-new-distiller-makes-it-at-home/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/tired-of-buying-distilled-water-by-the-jug-vevors-new-distiller-makes-it-at-home/vevor-296x197.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Design, objects and visual culture",
+        "items": [
+          {
+            "headline": "The design team that left Apple signs Muse Charm, Meta's AI device",
+            "body": "Alan Dye, Apple's former head of interface design, and Billy Sorrentino run an 11-person studio capped at 20; Muse Charm, a $299 keychain, was designed and manufactured in 11 months and reaches Meta stores on December 7, while more than 10 million people have already set up Muse agents.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651799/meta-muse-design-apple-brainstrust",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_1920,q_auto/wp-cms-2/2026/12/p-1-91651799-meta-muse-charm.jpg"
+          },
+          {
+            "headline": "Frutiger Aero, the glossy 2000s aesthetic, returns with Gen Z",
+            "body": "The style of shiny visuals full of water, sky and nature, which faded around 2013 and was named in 2017, is resurfacing in memes and nostalgic posts, boosted by Pantone choosing Aqua Splash as its 2027 Color of the Year.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651654",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91651654-frutiger-aero.jpg"
+          },
+          {
+            "headline": "A website works like a \"Google Maps\" of benches for crying in public",
+            "body": "The Bench, by Barcelona designer Nelka Caceres-Rivera, combines weather, mood and the city's open data on public seating to point to more secluded benches; the launch video drew 1.8 million views in a day, and the designer is considering expanding to other cities.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651189",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91651189-crying-bench.jpg"
+          },
+          {
+            "headline": "A screenless camera brings back the surprise of seeing photos later",
+            "body": "Paper Shoot's Aura Neon has a see-through body, saves 20MP JPEGs to an included 8GB SD card and offers a selector for color, black-and-white, sepia or blue tint before the shot; photos only appear when you remove the card or connect via USB-C.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/04/a-see-through-camera-without-a-screen-to-spoil-the-surprise/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/a-see-through-camera-without-a-screen-to-spoil-the-surprise/aura-neon-0-296x197.jpg"
+          },
+          {
+            "headline": "Nuo opera masks become a sliding puzzle for kids",
+            "body": "The Nuo Mask Puzzle, by Qiuju Wang, Ruijia Wang, Jing Xie and Si Chen, simplifies three characters from Enshi Nuo Opera, part of China's intangible cultural heritage, into a Klotski-style game that, once solved, fits into an acrylic frame and becomes a desk object.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/03/ancient-chinese-opera-masks-get-a-playful-makeover-as-colorful-sliding-puzzles-for-kids/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/ancient-chinese-opera-masks-get-a-playful-makeover-as-colorful-sliding-puzzles-for-kids/Nuo_mask_puzzle_01-296x197.jpg"
+          },
+          {
+            "headline": "Everyday objects gain hidden specialist functions",
+            "body": "TrendWatching gathers examples such as the Moove On suitcase concept by Italian designer Lorenzo Rimini, which doubles as a walking aid and seat; the Timex Tide Watch with Finisterre, with a tidal-cycle hand in a 500-unit run; and the Kodak SlideTag, a photo frame that is also a Bluetooth tracker, at $34.99.",
+            "source": "TrendWatching",
+            "url": "https://www.trendwatching.com/trends-and-insights/familiar-objects-combine-everyday-and-specialist-functions",
+            "image": "https://www.trendwatching.com/hubfs/Undercover%20Utility.jpg"
+          },
+          {
+            "headline": "A dog-adapted van shows the limits of \"pet-friendly\" design",
+            "body": "SpaceCamper's Classic+ Dog converts a VW Multivan with a netted rear compartment, crash pad, ventilation, temperature monitor, spill-proof bowl and ramp, targeting Germans who travel with their dogs (93.5% of owners); Core77 criticizes the wasted space and the blocked window smells.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146070/Another-Attempt-at-Designing-a-Dog-Friendly-Vehicle",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858961_lead_400_146070_.jpg"
+          },
+          {
+            "headline": "A Brazilian designer in Amsterdam celebrates fading urban objects",
+            "body": "Estefan Richter works with clocks, street signs and paper tickets in projects such as a redesign of transit cards, Dutch postage stamps and The City Object Compendium.",
+            "source": "It's Nice That",
+            "url": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+            "image": "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_ClockDesigns-ezgif.com-video-t.gif?class=w1440"
+          },
+          {
+            "headline": "Alex Webb's new book links street photography to the improvisation of the blues",
+            "body": "Walking Blues, published by Aperture, collects images of American urban life in which people appear and disappear behind frames, lampposts, umbrellas and masks, in layered scenes.",
+            "source": "It's Nice That",
+            "url": "https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226",
+            "image": "https://m.itsnicethat.com/original_images/alex-webb-photography-itsnicethat-1.jpg?class=w1440"
+          }
+        ]
+      },
+      {
+        "heading": "AI, security and privacy",
+        "items": [
+          {
+            "headline": "DoorDash confirms an AI-assisted breach of customer data",
+            "body": "Between October 22 and November 25, attackers used AI tools to access phone numbers, emails and home addresses; the company says IDs, bank accounts, cards and passwords were not affected, but has not disclosed how many accounts were hit and advises watching for phishing.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+            "image": "https://www.engadget.com/img/gallery/doordash-confirms-ai-assisted-data-breach/intro-1796375711.jpg"
+          },
+          {
+            "headline": "Character.AI agrees to sell what is left of the company after bankruptcy",
+            "body": "The buyer pays $32 million in cash and other consideration, and a Disney affiliate took a non-exclusive license to some of its intellectual property for $20 million; data and accounts of users under 18 will not be transferred, and the deal still needs court approval.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+            "image": "https://www.engadget.com/img/gallery/character-ai-has-reached-a-deal-to-sell-whats-left-of-its-brand-and-business/intro-1796300983.jpg"
+          },
+          {
+            "headline": "AI estimates death risk from an admission headshot",
+            "body": "University of Copenhagen researchers trained a model on 28,000 photos from Herlev Hospital to predict death within one day, one week or 30 days; it beat the current Early Warning Score by 34%, but is not ready for clinical use.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146074/Researchers-Train-AI-to-Predict-Mortality-Based-on-a-Headshot",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859031_lead_400_146074_.jpg"
+          },
+          {
+            "headline": "Former researcher says Anthropic's posture is hindering AI safety",
+            "body": "Shaya Zarkesh, who left the company about three months ago, argues that its conviction it must stay at the frontier leads Anthropic to discount rivals' safety concessions and fuels the race; he credits steps such as independent evaluators and delaying a frontier training run.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651885",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91651885-decoded-shaya-zarkesh.jpg"
+          },
+          {
+            "headline": "Business Insider cuts 25% of staff as AI answers shrink its traffic",
+            "body": "The Axel Springer outlet is reorganizing its newsroom into \"Depth\" and \"Reach\" units around star journalists and launching a premium subscription in the first quarter.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/business-insider-cuts-25-percent-staff-ai",
+            "image": "https://media.thenextweb.com/2026/12/people-using-phones-event-audience-1200.avif"
+          }
+        ]
+      },
+      {
+        "heading": "Work, care and society",
+        "items": [
+          {
+            "headline": "Macron calls refusing to hire young people because of AI \"stupidity\"",
+            "body": "At the Adopt AI Summit in Paris, the French president said today's juniors will be tomorrow's partners and that AI should speed up their learning; in the US, unemployment among labor-market entrants has risen more than 2.5 points since 2023, though economists disagree on how much AI is to blame.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/macron-ai-hiring-young-people-stupidity",
+            "image": "https://media.thenextweb.com/2026/12/macron-adopt-ai-stage-backdrop-1200.avif"
+          },
+          {
+            "headline": "How companies are reorganizing work around AI agents",
+            "body": "Research published in HBR, using Codex usage data and cases from Cisco, Virgin Atlantic and Chatham Financial, shows Cisco saving more than 1,500 hours a month and Chatham cutting data validation time by 85% to 90%; for now, gains are concentrated among early adopters.",
+            "source": "Harvard Business Review",
+            "url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents",
+            "image": "https://hbr.org/resources/images/article_assets/2026/11/Nov26_26_1292966046-383x215.jpg"
+          },
+          {
+            "headline": "Autonomy and support at work reduce worker languishing",
+            "body": "A University of Illinois study with 8,000 surveys from 4,420 US workers shows 57% struggling to feel engaged (down from 61%); when bosses share information and listen to staff, 74% report high autonomy, versus 25% when they don't.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651594",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-91651594-workers-are-languishing.jpg"
+          },
+          {
+            "headline": "\"Hallmark jobs\" reveal how Gen Z idealizes work",
+            "body": "Niche careers such as candle-making or running a B&B have become an online reference; only 6% of Gen Z say their main goal is a senior position, and 29% of US workers report frequent burnout, which fuels interest in \"AI-proof\" trades.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651577",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-91651577-hallmark-jobs.jpg"
+          },
+          {
+            "headline": "Caring for elderly relatives costs caregivers $3,241 a month on average",
+            "body": "Starting from an SNL sketch, A Place for Mom's CEO notes that 43% of caregivers already paying out of pocket fear the money will run out too soon and 8% have quit a job; she suggests siblings split costs and tasks early.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91650765",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91650765-what-the-snl-sister-sketch-missed-your-sisters-savings-are-not-a-senior-care-plan-caregivers-leadership-women-at-work.jpg"
+          },
+          {
+            "headline": "The holidays bring both joy and stress to Americans",
+            "body": "A Pew survey shows 89% see the season as joyful and 59% as stressful; 68% think society emphasizes the religious side of Christmas less than before, and 42% plan to attend religious services.",
+            "source": "Pew Research Center",
+            "url": "https://www.pewresearch.org/religion/2026/12/03/how-americans-feel-about-the-holidays/",
+            "image": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/11/PR_26.12.03_holidays_featured.jpg?w=1200&h=628&crop=1"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-03",
     "date": "2026-12-03",
     "displayDate": "12/03/2026",
