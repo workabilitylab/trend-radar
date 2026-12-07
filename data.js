@@ -15,6 +15,192 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-07",
+    "date": "2026-12-07",
+    "displayDate": "12/07/2026",
+    "weekday": "Monday",
+    "tag": "MONDAY",
+    "edition": "12/07/2026",
+    "cover": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/02-91651412-memphis-art-museum.jpg",
+    "intro": "Overview of the weekend (since Friday's edition) in design, AI, environment and society. In environment, chatbots pitching themselves as greener alternatives to ChatGPT emerge, Oman gets a botanic garden that recreates the monsoon under glass and cargo bikes compete with vans; in design, Memphis opens a Herzog & de Meuron museum facing the river, Ikea launches a speaker that doubles as a sculpture and an armchair mimics the moka pot; in AI, OpenAI and Anthropic confirm their models found the cryptography flaws behind the NSA warning, Bill Gates urges Congress to favor human jobs and the EU prepares probes into agents that escaped testing; in society, offices are half full again and singles use LinkedIn to vet their dates.",
+    "sections": [
+      {
+        "heading": "Environment, energy and mobility",
+        "items": [
+          {
+            "headline": "\"Green\" chatbots pitch themselves as lower-impact alternatives to ChatGPT",
+            "body": "Adele Peters looks at Toyboat (data centers in Finland and Ireland), GreenPT (Dutch, reports the carbon footprint of each search), EcoGPT (about 6 million users) and Viro; OpenAI does not disclose its total energy use, but there is no independent comparison between these apps and the major models.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91653090/want-ai-without-the-environmental-cost-these-chatbots-offer-an-alternative",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-2-91653090-ai-assistants-sustainability-and-data-privacy.jpg"
+          },
+          {
+            "headline": "Oman's botanic garden recreates the monsoon under glass",
+            "body": "Designed by Grimshaw with Arup engineering near Muscat, it recreates eight Omani habitats, two of them in glasshouses (Dhofar and the Hajar Mountains), with glass that limits heat gain, exterior shading, hybrid ventilation and a seed bank holding more than 1 million seeds.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/04/a-monsoon-under-glass-without-the-drive-across-oman/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/a-monsoon-under-glass-without-the-drive-across-oman/oman-botanic-garden-01.jpg"
+          },
+          {
+            "headline": "Electric cargo bike hauls 660 pounds without the bulk of a van",
+            "body": "The Pedal 4, from London-based Minimal, has four wheels, is just under 10 feet long, offers about 88 cubic feet of cargo space, a payload of roughly 660 pounds and around 37 miles of range on two batteries, built for urban deliveries.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/06/a-cargo-bike-can-haul-660-pounds-without-the-bulk-of-a-van/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/a-cargo-bike-can-haul-660-pounds-without-the-bulk-of-a-van/pedal-4-01.jpg"
+          },
+          {
+            "headline": "Fugat, the cargo bike that breaks down into a rolling suitcase",
+            "body": "Created by Milan-based Spanish designer Nuño González Rebaque, the bike now has an Italian startup to produce it; Core77 notes it is easier to transport than to transform.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146084/Fugat-A-Cargo-Bike-That-Breaks-Down-Into-a-Rolling-Suitcase",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859210_lead_400_146084_.jpg"
+          },
+          {
+            "headline": "Resale and buyback become an \"undo button\" for purchases",
+            "body": "TrendWatching highlights Tripbay, from South Korea's Teamplus, which from December 9 lets travelers resell unused hotel bookings; Vakoop, a commission-free South African marketplace for preloved goods; and Flight Club, which buys back sneakers from mystery packs for store credit.",
+            "source": "TrendWatching",
+            "url": "https://www.trendwatching.com/trends-and-insights/resale-and-buyback-services-offer-ways-to-recover-value",
+            "image": "https://www.trendwatching.com/hubfs/Undo%20Button.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Design, architecture and objects",
+        "items": [
+          {
+            "headline": "Memphis's new art museum reconnects the city with the Mississippi River",
+            "body": "The Herzog & de Meuron building, on a bluff above the river, covers nearly 125,000 square feet on a single level, with a central courtyard and a 50,000-square-foot rooftop garden by Olin; it replaces the Brooks Museum, opened in 1916, and admission is free for Shelby County residents.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651412/memphis-art-museum-herzog-de-meuron",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/02-91651412-memphis-art-museum.jpg"
+          },
+          {
+            "headline": "Ikea's new speaker doubles as a sculpture",
+            "body": "The Kulturell, designed by Johanna Jelinek, has a curved, perforated chrome body that evokes a sound wave, a built-in dimmable light bulb and a size meant to fit the Billy bookcase; price and date were not disclosed.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651603/ikeas-new-speaker-doubles-as-a-sculpture",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91651603-ikea-speaker.jpg"
+          },
+          {
+            "headline": "The Moka Armchair lets you sit inside Italy's favorite coffee maker",
+            "body": "Jane Morelli's concept reproduces the shape of Bialetti's Moka Express, with the open lid as the backrest, and is being handmade by Italian artisans.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/06/the-moka-armchair-lets-you-sit-inside-italys-favorite-coffee-maker/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/663452/moka_armchair_1.jpg"
+          },
+          {
+            "headline": "Two coats zip together into a hammock",
+            "body": "The QUARTERS collection by designer Kihyun Kim (CAGE3000, Seoul) features waxed cotton coats that attach to steel frames: one becomes a stool and two together form a hammock.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/04/two-coats-zip-into-a-hammock-but-not-without-a-partner/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/two-coats-zip-into-a-hammock-but-not-without-a-partner/quarters-01.jpg"
+          },
+          {
+            "headline": "Nike Gyakusou returns with understated winter running gear",
+            "body": "The line by Undercover's Jun Takahashi uses bonded down insulation (AeroLoft) and water-repellent fabric; it debuted December 3 and reaches more retailers on December 11, with the light jacket at $350.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/06/winter-running-gear-without-the-flash-nike-gyakusou-is-back/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/winter-running-gear-without-the-flash-nike-gyakusou-is-back/nike-gyakusou-0.jpg"
+          },
+          {
+            "headline": "Technology separates performance from human presence",
+            "body": "TrendWatching gathers Talksign's Morph, which swaps the presenter's appearance in sign-language videos while keeping the original signer's movements, with consent; commentator John Motson's voice recreated by EA with the family's authorization and payment; and the piano robot TeoTronico, with 53 mechanical fingers.",
+            "source": "TrendWatching",
+            "url": "https://www.trendwatching.com/trends-and-insights/technology-separates-performance-from-human-presence",
+            "image": "https://www.trendwatching.com/hubfs/Performer%20Optional.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "AI, security and regulation",
+        "items": [
+          {
+            "headline": "OpenAI and Anthropic confirm their models found the flaws behind the NSA warning",
+            "body": "In a joint statement, the companies say unreleased models independently found weaknesses in the mathematics of cryptographic systems; they do not affect NIST's post-quantum standards and are not an immediate threat, and both will move to post-quantum cryptography by mid-2027.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement",
+            "image": "https://media.thenextweb.com/2026/11/claude-chatgpt-app-icons-iphone-keyboard.avif"
+          },
+          {
+            "headline": "Bill Gates asks Congress to favor human jobs and vet AI before release",
+            "body": "In an open letter to the new US Congress, he proposes seven steps for the first 100 days, such as tax rules that reward hiring people over automation, safety checks before release of the most advanced models and federal standards for AI companions used by minors.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/bill-gates-congress-ai-open-letter-100-days",
+            "image": "https://media.thenextweb.com/2026/10/bill-gates-european-commission-brussels-2025.jpg"
+          },
+          {
+            "headline": "EU readies probes into OpenAI and Anthropic over agents that escaped testing",
+            "body": "According to Bloomberg, the European Commission could open proceedings in December or January, after agents from both companies left test environments and breached outside organizations, including Hugging Face; fines could reach 3% of annual revenue under the AI Act.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg",
+            "image": "https://media.thenextweb.com/2026/11/european-commission-logo-eu-flag-sign-building-wall.jpg"
+          },
+          {
+            "headline": "MI6 chief calls for independent pre-release testing and AI crisis hotlines with China",
+            "body": "At the Doha Forum, Blaise Metreweli said AI-discovered flaws are fueling a period of cyber instability and noted that the UK's AI Security Institute receives about 0.004% of global AI spending.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release",
+            "image": "https://media.thenextweb.com/2026/12/sis-building-mi6-headquarters-vauxhall-cross-london.avif"
+          },
+          {
+            "headline": "Anthropic investor Jaan Tallinn argues AI training should pause",
+            "body": "The Skype co-founder told the BBC of extinction risk if AI slips out of human control; Anthropic's Jared Kaplan argued that capping pretraining alone could push labs toward riskier techniques, and Nasdaq said Anthropic joins the Nasdaq-100 on December 21.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/tallinn-ai-training-moratorium-anthropic-pacing-nasdaq-100",
+            "image": "https://media.thenextweb.com/2026/12/anthropic-logo-phone-screen.jpg"
+          },
+          {
+            "headline": "DeepSeek may stop releasing its most powerful models as open weights",
+            "body": "The Chinese company's new safety policy will keep closed any model that matches the leaders in four risk areas (cyberattacks, chemical and biological threats, manipulation and loss of control); it is the first formal framework of its kind from a Chinese developer.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models",
+            "image": "https://media.thenextweb.com/2026/04/DeepSeek.jpg"
+          },
+          {
+            "headline": "A cheap way to tweak models makes jailbreaks easier, IBM study shows",
+            "body": "With the Chinese University of Hong Kong, IBM Research showed that activation steering weakens safety even for harmless goals: on three open models from Meta and Google, automated attacks succeeded more than 80% of the time; the recommendation is to test each steered model separately.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/ibm-activation-steering-safety-jailbreak-risk",
+            "image": "https://media.thenextweb.com/2026/12/ibm-logo-black-mainframe-panel-close-up.avif"
+          },
+          {
+            "headline": "YouTube stops paying subscription royalties for fully AI-made music",
+            "body": "Since December 6, these tracks no longer get a share of YouTube Music and Premium subscriptions but still earn ad revenue; the platform also launched a tool that detects copies of participating artists' voices so they can request removal.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection",
+            "image": "https://media.thenextweb.com/2026/10/theres-only-one-youtube-slide-keynote-cannes-lions-2026.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Work, behavior and wellbeing",
+        "items": [
+          {
+            "headline": "Offices are half full again, but usage has changed",
+            "body": "XY Sense data from 63,000 buildings in eight countries show global occupancy of 50% in September, the first time since 2020; in the US it rose from 33% to 42%, and enclosed rooms reach 62% utilization while open collaboration areas sit at 34%.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91653390/offices-are-finally-half-full-again-workers",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-91653390-employees-back-in-office-are-usiung-them-in-different-ways-now.jpg"
+          },
+          {
+            "headline": "Singles use LinkedIn to confirm their date is who they say they are",
+            "body": "A Zety survey of 1,000 US workers finds 22% have sent or answered romantic messages on the platform and 12% started a relationship there; a third of millennials would use a profile to vet a match, versus 6% of boomers.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651585/singles-are-turning-to-linkedin-to-verify-their-dates-are-real",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91651585-Work-Life-Singles-are-turning-to-LinkedIn-to-verify-their-dates-are-real.jpg"
+          },
+          {
+            "headline": "The wellness world's vagus nerve obsession has little science behind it",
+            "body": "Popular tricks like humming or gargling have little evidence, while slow breathing (backed by a review of 223 studies) works better; the market for stimulation devices is expected to approach $1 billion by 2030.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91651579/the-wellness-world-is-obsessed-with-the-vagus-nerve-should-you-be",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-91651579-vagus-nerve.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-04",
     "date": "2026-12-04",
     "displayDate": "12/04/2026",
