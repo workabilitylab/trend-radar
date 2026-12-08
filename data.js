@@ -15,6 +15,205 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-08",
+    "date": "2026-12-08",
+    "displayDate": "12/08/2026",
+    "weekday": "Tuesday",
+    "tag": "TUESDAY",
+    "edition": "12/08/2026",
+    "cover": "https://www.yankodesign.com/images/design_news/2026/12/bacteria-help-make-terrazzo-like-floor-tiles-without-a-kiln/Mimmik-Tile-01.jpg",
+    "intro": "Overview of the last 24 hours in design, AI, environment and society. In environment, Swedish scientists turn balsa wood into a film that replaces plastic, bacteria make kiln-free tiles and brands start paying for donations and returns; in design, Figma faces designers who already build directly in AI tools, a bookcase reads spines and a font scrambles text for bots; in AI, OpenAI calls for a shared capability cap, California proposes auditors inside AI companies and the UK rejects a law; in society, New York gets a flood of subscription complaints and researchers describe the anxiety of remote workers.",
+    "sections": [
+      {
+        "heading": "Environment, materials and mobility",
+        "items": [
+          {
+            "headline": "Balsa wood becomes a transparent, flexible film as a plastic alternative",
+            "body": "Researchers at Linköping University in Sweden, led by Peter Olsén, strip lignin and hemicellulose with acid and modify the cellulose to make a film whose strength relative to density rivals aluminium and is several times that of nylon; the team admits the process still needs to be greener. Plastic uses about 10% of the world's oil.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91652347",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91652347-chemical-treatment-wood-plastic-alternative.jpg"
+          },
+          {
+            "headline": "Bacteria help make terrazzo-like floor tiles without a kiln",
+            "body": "FRONT and Biomason's Mimmik Tile binds stone grains with a calcium carbonate binder that bacteria help form at room temperature; made in Ikast, Denmark, it was used in the renovation of Tower Bridge Court in London. A preliminary estimate puts emissions about 60% below a Portland cement tile, with a verified environmental declaration still pending.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/07/bacteria-help-make-terrazzo-like-floor-tiles-without-a-kiln/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/bacteria-help-make-terrazzo-like-floor-tiles-without-a-kiln/Mimmik-Tile-01.jpg"
+          },
+          {
+            "headline": "Brands reward customers for donating, returning goods or charging at home",
+            "body": "TrendWatching cites Australia's Grumpi, which refunds 75% of the price of furniture donated to charity; Soneil's Spark Cashback in Canada, which returns the home-charger deposit after 1,250 kWh; and Crocs' takeback program in 17 Singapore stores, with a 15% discount, wearable pairs donated and worn-out ones recycled.",
+            "source": "TrendWatching",
+            "url": "https://www.trendwatching.com/trends-and-insights/brands-reward-donation-takeback-and-home-charging",
+            "image": "https://www.trendwatching.com/hubfs/Backed%20Bonus.jpg"
+          },
+          {
+            "headline": "A cargo bike built to carry a dog toured 7,250 km across Europe",
+            "body": "British physicist Daniel Rayneau-Kirkhope of D.R.K. Cycles (Italy) designed a bike with a removable rain-proof roof, trellis frame and elastomer shock absorbers; with his partner Arianna Casiraghi and their dog Zola, he rode through seven countries to raise awareness of climate change.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146313/DRKs-Custom-Cargo-Bikes-for-Hauling-Dogs",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865545_lead_400_146313_.jpg"
+          },
+          {
+            "headline": "AI plus employee ownership for home-energy installers",
+            "body": "The CEOs of Northern Pacific Power and Balto Energy argue for employee stock ownership plans (ESOPs) to share AI gains with workers; they use AI to help local solar, battery, charger and heat-pump installers design systems and build proposals, and pitch the model as a succession path for retiring owners.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91631727",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91631727-Work-Life-AI-can-do-more-than-make-people-more-productive.-It-can-turn-workers-into-owners.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Design, objects and brands",
+        "items": [
+          {
+            "headline": "Dylan Field fights to prove Wall Street wrong about Figma and AI",
+            "body": "Teams like Chad Johnson's at Luxury Presence now skip Figma and build interfaces directly in Claude Code or Codex; Designer Fund research says 91% of UI designers use AI at least weekly, and the CEO is betting on keeping human creativity at the center.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91632403/figma-dylan-field-design-ai-wall-street",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-2-91632403-how-figmas-dylan-field-is-fighting-to-prove-wall-street-wrong-about-design-and-ai-or-why-figma-ceo-dylan-field-refuses-to-let-wall-street-write-off-human-designers.jpg"
+          },
+          {
+            "headline": "An AI bookcase reads spines and lights up the books that answer a question",
+            "body": "Oracle Shelf, by Amsterdam studio Modem with design by Phil Procter, catalogs volumes by camera and explains its picks on an e-ink handheld; it has no price or consumer sales, struggles with obscure books and sends data to a remote server.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91652710/the-ai-bookcase-that-will-make-you-want-to-have-a-lot-more-books",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91652710-oracle-bookshelf.jpg"
+          },
+          {
+            "headline": "An \"AI-proof\" font scrambles text for crawlers",
+            "body": "Sans AI, by Helsinki studio Public Letters, looks like a typewriter face to readers but encrypts the text for AI crawlers; built with an RMIT University algorithm and the Australian Writers' Guild, it targets screenwriters but breaks screen readers, search and copy-paste.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91652281",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91652281-sans-ai-font.jpg"
+          },
+          {
+            "headline": "Tacit headphones turn silent lip movements into text",
+            "body": "Created by neuroscientist Tyler Benster, the $500 headphones send low-power radio waves across the head and read how tongue, lips and jaw distort them; text goes to apps or AI assistants. They ship in fall 2027, and the long-term effects of the waves on the brain remain little studied.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146309/These-Tacit-Headphones-Can-Read-Your-Lips",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865476_lead_400_146309_.jpg"
+          },
+          {
+            "headline": "Our Place brings its cookware design to an electric grill",
+            "body": "The $449 grill, on preorder from December 8, reaches 600°F within minutes, has cast-iron grates that fit in a sink or dishwasher and earthy colors; the aim is to make grilling simple for people who don't see themselves as grillers.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91652239",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91652239-our-place-grill.jpg"
+          },
+          {
+            "headline": "A Dutch tiny camper hides its kitchen behind a rear hatch",
+            "body": "The Custom Compacts S, from a father-and-son shop, measures about 12 ft 10 in and 948 lbs, with a two-burner stove in a rear cabinet and an 83 x 49 in mattress; the base model costs €18,500, without sink or fridge.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/07/a-tiny-camper-with-a-real-bed-and-a-hidden-kitchen/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/a-tiny-camper-with-a-real-bed-and-a-hidden-kitchen/s-camping-01.jpg"
+          },
+          {
+            "headline": "Dr. Martens revives its founder's line for a new brand platform",
+            "body": "Global creative director Neil Cummings explains With Bouncing Soles: an identity with custom typefaces, a redrawn wordmark, new ecommerce, four brand centres and a campaign with Chloë Sevigny and Jordan Stephens, built on the line printed on the 1460 boot's heel loop.",
+            "source": "It's Nice That",
+            "url": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
+            "image": "https://m.itsnicethat.com/original_images/KEY_ART_16X9_odSrgXn.png?class=w1440"
+          }
+        ]
+      },
+      {
+        "heading": "AI, regulation and platforms",
+        "items": [
+          {
+            "headline": "OpenAI's chief scientist calls for a shared cap on model capability",
+            "body": "Jakub Pachocki told MIT Technology Review that labs should agree on a limit measured by perplexity, since slowing down alone would hand control to rivals; Anthropic's Jared Kaplan published its loss curve and warned the metric can be gamed.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/jakub-pachocki-stopping-point-mit-technology-review",
+            "image": "https://media.thenextweb.com/2026/12/jakub-pachocki-openai-livestream-october-2025-1200.avif"
+          },
+          {
+            "headline": "California bill would embed third-party auditors in major AI companies",
+            "body": "The Assure Act, backed by Attorney General Rob Bonta and introduced by Rebecca Bauer-Kahan, would let the state pause certain models and extend rules to smaller firms; a separate bill from Senator Josh Becker would let an emergency agency limit compute for frontier models.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+            "image": "https://www.engadget.com/img/gallery/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/intro-1796687050.jpg"
+          },
+          {
+            "headline": "UK rejects a law for frontier AI",
+            "body": "Business secretary Jonathan Reynolds said mandatory pre-release testing could cut Britain off from the most advanced models; the same weekend, the government committed £146.8m to AI hardware from startups Fractile, OLIX and Lumai.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/jonathan-reynolds-uk-ai-law-frontier-models",
+            "image": "https://media.thenextweb.com/2026/12/jonathan-reynolds-portrait-navy-suit-red-tie-600.avif"
+          },
+          {
+            "headline": "ChatGPT ads hit a $3bn run rate on Cyber Monday",
+            "body": "CFO Sarah Friar said the figure was $2bn less than a month earlier, with ads in 90 countries and over 100,000 advertisers; she cautioned it reflects a single day, and the WSJ reported OpenAI's annualized revenue stalled at about $50bn.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar",
+            "image": "https://media.thenextweb.com/2026/12/sarah-friar-openai-cfo-davos-panel-wef-2026-600.avif"
+          },
+          {
+            "headline": "Employees run far more AI agents than companies can see",
+            "body": "A Pluto Security report based on about 2 million sessions a month finds 72% of users with an AI skill installed (up from 43% in June) and 55% of coding-agent users are not developers; in one case, 33 agents were visible but 953 existed.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/pluto-security-report-employees-ai-agents-visibility",
+            "image": "https://media.thenextweb.com/2026/12/pluto-security-team-yellow-sofa-pluto-logo-600.avif"
+          },
+          {
+            "headline": "Notion's pivot to AI agents alienates loyal users",
+            "body": "Free personal plans created after November 23 now cap at 5,000 blocks and 512 MB; co-founder Akshay Kothari says agents already create more documents than humans, and longtime users complain of poor warning and explore options like Obsidian.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91654035",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_1920,q_auto/wp-cms-2/2026/12/p-1-91654035-what-is-going-on-with-notion.jpg"
+          },
+          {
+            "headline": "WhatsApp adds on-device scam alerts",
+            "body": "Scam Alert warns when a message from an unknown sender looks fraudulent and shows the sender's location and shared groups, within end-to-end encryption; it starts in English-speaking countries, with more languages in 2027.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+            "image": "https://www.engadget.com/img/gallery/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/intro-1796679321.jpg"
+          },
+          {
+            "headline": "Share of Americans getting news from chatbots rises to 15%",
+            "body": "It was 9% in 2025; among these users, 57% say they encounter inaccurate information at least sometimes, and only 1% prefer chatbots as their main news source.",
+            "source": "Pew Research Center",
+            "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
+            "image": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.07_ai-chatbot_featured.png?w=1200&h=628&crop=1"
+          },
+          {
+            "headline": "AI summaries in search become routine, but trust stays low",
+            "body": "59% of U.S. adults see them often (up from 45% in 2025); 58% trust them at least somewhat but only 7% a lot, and the habit is far higher among under-30s (76%) than over-65s (33%).",
+            "source": "Pew Research Center",
+            "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/"
+          }
+        ]
+      },
+      {
+        "heading": "Consumption, work and wellbeing",
+        "items": [
+          {
+            "headline": "NYC's click-to-cancel rule draws 391 complaints in its first month",
+            "body": "In force since October 1, the rule beat in one month the roughly 100 complaints of all 2025; gyms make up over a fifth, with Planet Fitness (37) ahead of Adobe (34) and Amazon (10), and none indicated a refund so far.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91653947/nyc-click-to-cancel-rule-complaints-list-worst-offenders-planet-fitness-adobe",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91653947-nyc-click-to-cancel-rule-complaints-list.jpg"
+          },
+          {
+            "headline": "\"Invisibility anxiety\" pushes remote workers to reply too fast",
+            "body": "Research by Hui Liao and Yasha Spriha, forthcoming in the Academy of Management Journal, shows fear of being overlooked drives faster replies to managers, building trust but also exhaustion and blurred work-family lines; the advice is to judge results, not speed.",
+            "source": "Harvard Business Review",
+            "url": "https://hbr.org/2026/12/the-invisible-anxiety-fueling-remote-employees-communication",
+            "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_07_98310871-383x215.jpg"
+          },
+          {
+            "headline": "Nearly half of dementia cases may be preventable through daily habits",
+            "body": "Harvard's JoAnn Manson estimates about 45% of cases hinge on lifestyle; experts recommend 7 to 9 hours of regular sleep, 30 minutes of brisk walking a day, blood pressure and cholesterol control, and an active social and mental life.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91653414",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-91653414-everyday-habits-to-prevent-dementia.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-07",
     "date": "2026-12-07",
     "displayDate": "12/07/2026",
