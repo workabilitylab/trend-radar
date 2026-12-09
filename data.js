@@ -15,6 +15,213 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-09",
+    "date": "2026-12-09",
+    "displayDate": "12/09/2026",
+    "weekday": "Wednesday",
+    "tag": "WEDNESDAY",
+    "edition": "12/09/2026",
+    "cover": "https://www.yankodesign.com/images/design_news/2026/12/stained-glass-might-be-the-best-curtain-alternative-nobody-talks-about/sherbrooke_stained_glass_curtains_1.jpeg",
+    "intro": "Overview of the last 24 hours in design, AI, environment and society. In environment, the World Economic Forum seeks private capital for water, smallholder farmers face the climate and a Texas gas plant for data centers asks for more Korean money; in design, Trump wants to change the Kennedy Center's columns, Oreo designs cookies with aerospace-style simulation and stained glass returns as an alternative to curtains; in AI, Anthropic bans using Claude to break cryptography, Microsoft asks Congress for power to halt dangerous models and Google launches Nano Banana 3; in society, US job growth stays weak and leaders who talk about mental health earn trust.",
+    "sections": [
+      {
+        "heading": "Environment, resources and energy",
+        "items": [
+          {
+            "headline": "Water needs $6.2 trillion by 2030, and the World Economic Forum wants to bring in private capital",
+            "body": "A WEF white paper with BCG notes that water underpins about 60% of global GDP and that more than 70% of annual water-infrastructure investment needs remain unfunded; it points to industrial recycling, desalination and watershed restoration as projects that can attract investors and outlines four financing models that have already worked.",
+            "source": "World Economic Forum",
+            "url": "https://www.weforum.org/publications/scaling-water-finance-mobilizing-private-capital-for-water-resilience",
+            "image": "https://assets.weforum.org/cms/images/reports/8249/d1133fae6a07_cropped-daa1509aa598-472170-thumbnail-cover-landscape.png"
+          },
+          {
+            "headline": "Smallholder farmers grow the ingredients of the holidays, and the climate is squeezing them",
+            "body": "Frontier Co-op CEO Tony Bedard notes that farms of up to 2 hectares make up about 85% of the world's farms but hold only 9% of farmland; vanilla, one of the most volatile commodities and increasingly exposed to climate disasters, shows the risk, and the company backs cooperatives in Madagascar's SAVA region with regenerative organic agroforestry and savings groups.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91653718/the-smallholder-farmers-behind-our-favorite-holiday-traditions",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/1-2026-12-04T164558.533.png"
+          },
+          {
+            "headline": "US asks South Korea for $7.6 billion more for a gas plant that will power Texas data centers",
+            "body": "Project Star, in Encinal, is a $22.3 billion, 6.5 GW combined-cycle plant with eight data center buildings; together with the first $2.4 billion payment, Korean money would reach about $10 billion, part of the $350 billion package agreed in exchange for lower tariffs. Seoul has until December 22 to decide.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/us-korea-7-6bn-texas-ai-power-plant",
+            "image": "https://media.thenextweb.com/2026/12/stargate-abilene-data-center-aerial.jpg"
+          },
+          {
+            "headline": "Silicone lids turn ordinary bowls into storage containers and replace plastic wrap",
+            "body": "Japanese retailer Cainz sells round and rectangular covers that create a partial vacuum over a bowl when pressed in the center; the rim must be dry and grease-free, and the seal is not fully airtight.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146321/Silicone-Lids-That-Turn-Your-Existing-Bowls-into-Food-Storage-Containers",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1865623_lead_400_146321_.jpg"
+          },
+          {
+            "headline": "DoorDash expands Wing drone delivery to 50 communities in 2027",
+            "body": "The rollout reaches ten US metro areas, including Houston, Detroit, Phoenix and Philadelphia; deliveries average under four minutes, and Wing estimates about 2.6 million miles of trips taken off the roads.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91655024/a-big-change-is-coming-to-the-doordash-app-for-millions-of-americans",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-2-91655024-doordash-app-change.jpg"
+          },
+          {
+            "headline": "For Colossal, the dodo is the demo, not the product",
+            "body": "Rebecca Heilweil reports that the \"de-extinction\" company, valued at $10.2 billion, is betting on spinouts such as Breaking (plastic-degrading bacteria), biobanking and licensing its data and gene-editing stack; scientists dispute that its \"dire wolves\" are revived species.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91654674/colossal-biosciences-mammoth-business-opportunity-is-hiding-in-plain-sight-and-we-found-it",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-2-91654674-youve-heard-a-lot-about-colossal-biosciences-but-you-actually-have-no-idea-what-it-does.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Design, architecture and objects",
+        "items": [
+          {
+            "headline": "Trump proposes swapping the Kennedy Center's slender columns for neoclassical ones",
+            "body": "After a court ruling that lets the center close for two years for renovation but bars demolishing it or putting his name on it, the president posted an image, apparently AI-generated, with wide columns replacing those of Edward Durell Stone's 1971 design; critics see a \"blanding\" of federal architecture in Washington.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91654300/trump-has-plans-for-kennedy-centers-iconic-columns",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91654300-kencen-columns.jpg"
+          },
+          {
+            "headline": "Oreo uses aerospace-style simulation to design its cookies",
+            "body": "Mondelēz has spent 18 months testing the Oreo Developer Portal, which uses finite element analysis and a machine learning model to predict breakage and moisture loss; the Rudolph-themed cookies were the first product designed start to finish in the tool, which spared another round of physical trials.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91652789/why-oreo-is-using-aerospace-technology-to-redesign-its-cookies",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_1024/wp-cms-2/2026/12/p-1-91652789-Design-Holiday-oreos.jpg"
+          },
+          {
+            "headline": "Stained glass returns as an alternative to curtains",
+            "body": "Sarang Sheth revisits Frank Lloyd Wright's \"light screens\" and shows a Montreal house restored by Vives St-Laurent, with amber and olive panels made by La Maison Vitrailliste; hammered and textured glass gives privacy without blocking light, and peel-and-stick film is the option for renters.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/08/stained-glass-might-be-the-best-curtain-alternative-nobody-talks-about/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/stained-glass-might-be-the-best-curtain-alternative-nobody-talks-about/sherbrooke_stained_glass_curtains_1.jpeg"
+          },
+          {
+            "headline": "A single cast aluminum joint yields two different chairs",
+            "body": "Designer Lehel Juhos's TRIAL Easy and TRIAL Standard chairs share the same joint and change only the parametrically sized tubes; reusing the costly casting tool simplifies production.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/08/one-aluminum-joint-unlocks-multiple-possibilities-in-this-modular-furniture-collection/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/11/one-aluminum-joint-unlocks-multiple-possibilities-in-this-modular-furniture-collection/Trial_chair_furniture_01.jpg"
+          },
+          {
+            "headline": "Chinese 3D printer prints in plastic, then paints in full color",
+            "body": "The FA3D DIO X, from a Shenzhen team of Creality and Bambu Lab alumni, has two independent toolheads: one extrudes plastic and the other applies UV ink at 1,440 dpi. It reaches Kickstarter in Q1 2027 from $699 (FDM-only), with a planned retail price of $3,799, and the company plans to open-source the toolhead files.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/08/fa3ds-dual-head-3d-printer-prints-in-plastic-then-paints-in-full-color-behind-the-design-with-yd/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/fa3ds-dual-head-3d-printer-prints-in-plastic-then-paints-in-full-color-behind-the-design-with-yd/FA3D-DIO-X-Series-hero-1.jpg"
+          },
+          {
+            "headline": "Yuri Suzuki builds a miniature sonic fairground",
+            "body": "Onomatopia, at Osh Gallery in Pentagram's London offices until January 7, 2027, gathers five musical dioramas of rides (rollercoaster, Ferris wheel, dodgems, helter-skelter and carousel) inspired by Epcot and utopian cities; the artist estimates 20 years to build the park at full scale.",
+            "source": "It's Nice That",
+            "url": "https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226",
+            "image": "https://m.itsnicethat.com/original_images/Harmony_in_Motion1.jpg?class=w1440"
+          },
+          {
+            "headline": "Charles O'Rear, who shot Windows XP's \"Bliss\" photo, has died",
+            "body": "The photographer, who died in November at 84, took the green-hill image in 1996 in Sonoma County with a Mamiya camera and Fujifilm Velvia film; he predicted it would be recognized by more people than any other photograph.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2340266/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died/",
+            "image": "https://www.engadget.com/img/gallery/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died/intro-1796767699.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "AI, regulation and platforms",
+        "items": [
+          {
+            "headline": "Anthropic bans using Claude to develop new ways to break cryptography",
+            "body": "The rule covers all users, including Cyber Verification Program partners, with checks on Opus 5.5, Fable 5.2 and Mythos 5.2; adding encryption to apps and finding bugs in encryption code remain allowed, and the company expects it to affect under 0.006% of Opus sessions.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy",
+            "image": "https://media.thenextweb.com/2026/10/anthropic-wordmark-3d-render-purple-glass.jpg"
+          },
+          {
+            "headline": "Microsoft asks Congress for power to halt dangerous AI releases",
+            "body": "Brad Smith released the 65-page white paper \"AI Safety Can't Wait\" with five steps, including government testing before frontier models launch, reporting critical incidents within 72 hours and barring private AI built to break encryption; open-weight models would be excluded.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+            "image": "https://media.thenextweb.com/2026/12/brad-smith-microsoft-web-summit-2022-centre-stage.jpg"
+          },
+          {
+            "headline": "Google's Nano Banana 3 edits one object without touching the rest of the image",
+            "body": "The model splits an image into background, object and text layers, recolors by hex code, outputs SVG with editable text and is coming to Figma Weave, Adobe and Unreal Engine; every image carries a SynthID watermark and C2PA credentials.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/google-nano-banana-3-image-model-layers-object-editing",
+            "image": "https://media.thenextweb.com/2026/12/google-nano-banana-3-woven-rugs-header.jpg"
+          },
+          {
+            "headline": "Suno will label AI songs made with \"some human involvement\"",
+            "body": "Any track built from more than one prompt qualifies, which covers most of them, since over 80% use custom mode; the company also promises \"Liner Notes\" showing how a track was made and a human-authored badge, with no launch date.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/suno-human-involvement-label-ai-music",
+            "image": "https://media.thenextweb.com/2026/12/suno-logo-smartphone-neon-lights.jpg"
+          },
+          {
+            "headline": "The New York Times sues Musk's SpaceXSI over Grok's training",
+            "body": "The paper accuses the chatbot of using millions of articles without permission and reproducing them nearly verbatim, and seeks billions in damages and the destruction of models trained on its content; it is the first such case by a US outlet against the company.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+            "image": "https://media.thenextweb.com/2026/10/grok-logo-smartphone-laptop-keyboard.jpg"
+          },
+          {
+            "headline": "YouTube opens face-deepfake alerts to anyone",
+            "body": "Likeness detection, previously limited to creators in YouTube Studio, now accepts any account through the iPhone and Android app; users must submit a photo ID and a short video, and for now only faces are detected, not voices.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/",
+            "image": "https://www.engadget.com/img/gallery/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/intro-1796770623.jpg"
+          },
+          {
+            "headline": "ARTEX, an AI attack tool, may be behind the UK government outage",
+            "body": "The Department for Work and Pensions' benefits systems were down for five days; posted on GitHub in July as a defensive tool, ARTEX connects AI models to security tools and has been used against six South Korean banks and by six hacking groups, according to Microsoft.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91655107/artex-cybersecurity-explained",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-2-artex-cybersecurity-explained.jpg"
+          },
+          {
+            "headline": "The \"AI sweater\" trend takes over Instagram and TikTok",
+            "body": "AI-generated black-and-white portraits show people with brightly colored sweaters pulled over their faces, made from a copy-and-paste ChatGPT prompt; the pose appears to come from author Crystal Bright's headshot, copied by AI within 24 hours.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91654571/everyone-on-instagram-seems-to-be-posing-in-the-same-sweater-heres-whats-going-on",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91654571-ai-sweater.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Work, consumption and society",
+        "items": [
+          {
+            "headline": "What if weak US job growth is here to stay?",
+            "body": "The US lost 6,000 jobs in November, yet unemployment fell to 4%; with an aging population and less immigration, the labor force is set to shrink in 2026 for only the fifth time since 1948, and hiring is about 18% below 2022, hitting younger workers hardest.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91654999/what-if-weak-job-growth-is-the-new-normal",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91654999-quick-hit-what-if-weak-job-growth-is-the-new-normal.jpg"
+          },
+          {
+            "headline": "Employees respect leaders who are open about their mental health",
+            "body": "A study by IMD and the University of Tennessee with more than 1,500 US and UK workers finds that bosses who disclose depression are seen as more honest and trustworthy, with no loss of perceived competence, and make teams more willing to discuss the topic.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91653402/people-respect-leaders-who-are-honest-about-their-mental-health",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91653402-mental-health-honesty.jpg"
+          },
+          {
+            "headline": "Shoplifting drives customers away, and locked shelves may make it worse",
+            "body": "A study of 62,237 stores in 26 US cities links each nearby theft to a 9% drop in next-month sales; 60% of shoppers regularly find locked merchandise and 27% switched retailers or gave up on the purchase.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91654487/locked-shelves-stores-backfire-retailers",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91654487-stores-on-lockdown.jpg"
+          },
+          {
+            "headline": "Entertainment firms bring shows and musicals to audiences abroad",
+            "body": "TrendWatching cites Nigeria's LivDot, which sells online access to concerts for the diaspora in London, Houston and Toronto; South Korea's Orot Planet, with Korean subtitles for musicals in Shanghai; and Brazil's Sommos Brics, a free platform for cultural content from BRICS countries, to be unveiled on December 11.",
+            "source": "TrendWatching",
+            "url": "https://www.trendwatching.com/trends-and-insights/entertainment-firms-connect-with-audiences-abroad",
+            "image": "https://www.trendwatching.com/hubfs/Direct%20Corridors.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-08",
     "date": "2026-12-08",
     "displayDate": "12/08/2026",
