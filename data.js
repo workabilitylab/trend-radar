@@ -15,6 +15,211 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-11",
+    "date": "2026-12-11",
+    "displayDate": "12/11/2026",
+    "weekday": "Friday",
+    "tag": "FRIDAY",
+    "edition": "12/11/2026",
+    "cover": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_3840,q_auto/wp-cms-2/2026/12/p-1-91655588-nyc-philharmonic.jpg",
+    "intro": "Overview of the last 24 hours in design, AI, environment and society. In the environment, NASA satellites catch pollution from the largest US data center, a window heat pump reaches homes and a study links charging station design to women's low EV adoption; in design, the New York Philharmonic gets a neon identity and the Yakult bottle nears six decades unchanged; in AI, Chinese open models now handle 80% of tokens on OpenRouter, DeepSeek targets a $250 billion stock market debut and AI attacks knock out unemployment systems in several US states; in society, Pew measures who stays home with the kids and Apple lets lenders lock the iPhones of buyers who miss payments.",
+    "sections": [
+      {
+        "heading": "Environment, energy and infrastructure",
+        "items": [
+          {
+            "headline": "Satellite spots pollution from Colossus 2, the largest US data center",
+            "body": "MIT engineers used data from NASA's TEMPO satellite to measure nitrogen oxides from SpaceX's Memphis data center: the average was about 870 kg per hour, peaking at 1,250 kg/h in August, roughly 19 times what would be expected if the gas turbines had standard emissions controls; only 14 of the 69 turbines had such controls in July. The study was published in PNAS.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91655608/spacex-data-center-air-pollution-in-space-mit-study",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-91655608-spacex-data-center-pollution-from-space.jpg"
+          },
+          {
+            "headline": "Gradient's window heat pump reaches homeowners",
+            "body": "After focusing on apartment buildings, the startup is now selling a saddle-shaped unit to consumers that fits over a window in about an hour, with no electrician or wall cut; each 9,300 BTU unit covers up to 500 sq ft, heats even at -13°F and costs about $3,500 installed on average, with initial sales in New York City and Boston.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91655616/gradient-heat-pump",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_3840,q_auto/wp-cms-2/2026/12/p-1-91655616-gradient-heat-pump.jpg"
+          },
+          {
+            "headline": "Isolated, dark charging stations keep women away from EVs",
+            "body": "Women buy half of all cars in the US but own only about a third of EVs; an Ohio State study of 1,220 drivers links part of the gap to feeling unsafe at charging points and recommends more lighting, monitoring, emergency buttons and chargers near grocery stores and shops.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91654937/electric-cars-have-a-charging-station-problem-and-its-worst-for-women",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_1920,q_auto/wp-cms-2/2026/12/p-1-91654937-women-and-ev-purchases.jpg"
+          },
+          {
+            "headline": "AI data centers abroad, underground, undersea or in orbit?",
+            "body": "A Brookings analysis shows the US received 72% of new AI compute capacity between 2022 and June 2026 and that local resistance is pushing companies elsewhere; orbital data centers would only be competitive if launch costs fell from about $1,500 to $100 per kilogram.",
+            "source": "Brookings",
+            "url": "https://www.brookings.edu/articles/home-abroad-undersea-or-orbit-building-the-next-generation-of-frontier-ai-data-centers/",
+            "image": "https://www.brookings.edu/wp-content/uploads/2026/12/GettyImages-2308533489.jpg?quality=50&w=500"
+          },
+          {
+            "headline": "Industry urges the US not to impose blanket bans on foreign grid equipment",
+            "body": "Thirteen groups led by NEMA, including the US Chamber of Commerce and American Clean Power, ask the Energy Department for a risk-based approach to implementing August's emergency order, warning that broad bans would disrupt supply chains while power demand and costs are rising; rules are due around December 24.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/10/energy-industry-grid-tech-import-bans"
+          }
+        ]
+      },
+      {
+        "heading": "Design, brands and objects",
+        "items": [
+          {
+            "headline": "The New York Philharmonic swaps black and white for neon",
+            "body": "Agency JKR redesigned the 184-year-old orchestra's identity, now under Gustavo Dudamel, with vivid blues, pinks and yellows, piano keys echoing crosswalk stripes, illustrations by seven artists (such as a trumpet made of subway lines) and motion inspired by conducting gestures. The motto is \"from the stage to the street,\" to attract younger audiences.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91655588/nyc-philharmonic",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_3840,q_auto/wp-cms-2/2026/12/p-1-91655588-nyc-philharmonic.jpg"
+          },
+          {
+            "headline": "The Yakult bottle may be the most widely distributed package ever",
+            "body": "Designed in 1968 by Isamu Kenmochi and inspired by kokeshi dolls, the plastic bottle replaced returnable glass and has never changed; its waist was not meant as a grip but to fit the production line's guides. About 38 million units are sold daily in more than 40 countries.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146369/The-Most-Widely-Distributed-Package-Design-of-All-Time",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866075_lead_400_146369_.jpg"
+          },
+          {
+            "headline": "Ex-Dyson designer creates a folding bike with no handlebar wobble",
+            "body": "James Harness spent six years launching Foray, a line of four carbon folding bikes with belt drives and a patented steering column that reduces handlebar flex; prices run from £3,699 to £6,499 (e-bike), with deliveries from Q3 2027.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/10/an-ex-dyson-car-designer-spent-six-years-making-the-perfect-wobble-free-folding-bike/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/an-ex-dyson-car-designer-spent-six-years/foray_foldable_bike_1.jpeg"
+          },
+          {
+            "headline": "Chinese SUVs lift one wheel off the ground, no jack needed",
+            "body": "Denza (BYD), Aito (Huawei) and Li Auto offer hydraulic or electromagnetic suspensions that raise one wheel for tire changes; the cars can still drive on three wheels, which helps get out of mud and even parking boots.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146365/No-Jack-Required-These-Chinese-SUVs-Can-Raise-One-Wheel-Off-the-Ground-and-Still-Drive",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866037_lead_400_146365_.jpg"
+          },
+          {
+            "headline": "Snow Peak's first inflatable tent pitches in five minutes",
+            "body": "The Aero Cumulus Shell swaps poles for TPU air beams, measures 17 x 12.5 ft with 6.6 ft of headroom and weighs 53 lb packed; it costs ¥242,000 in Japan (about $1,550) and about $2,000 in North America.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/10/snow-peaks-first-inflatable-ground-tent-is-a-17-foot-living-room-that-stands-up-in-five-minutes/"
+          },
+          {
+            "headline": "House of Hackney wallpaper reveals a glowing forest under blacklight",
+            "body": "Luciferin Wood looks like a daytime woodland but shows orbs and threads of light under UV-A thanks to a clear toner; it is the first release of The Unseen project, inspired by the temperate rainforest at Cabilla in Cornwall, with a soundtrack by Andy Bell built from plant and fungi readings.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/10/blacklight-reveals-a-hidden-forest-in-house-of-hackneys-wallpaper/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/blacklight-reveals-a-hidden-forest-in-house-of-hackneys-wallpaper/luciferin-wood-01.jpg"
+          },
+          {
+            "headline": "A Mexican sign painter hand-draws Ojala's packaging",
+            "body": "Montreal studio Wedge created the identity for the frozen Mexican food line with illustrations and lettering by Giovanni Bautista, a third-generation sign painter, inspired by the \"rótulos mexicanos\" of food stalls.",
+            "source": "It's Nice That",
+            "url": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
+            "image": "https://m.itsnicethat.com/original_images/4-Wedge_Ojala_Quesadillas.png?class=w1440"
+          },
+          {
+            "headline": "A book of graphic design activities to do with kids",
+            "body": "Loredana Bontempi, co-founder of Milan studio Frakas, publishes the 240-page \"Doing Design With Kids\" with Set Margins, with playful mini-briefs from studios such as Studio Yukiko, La Tigre and Hato Press, many tested with her son.",
+            "source": "It's Nice That",
+            "url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
+            "image": "https://m.itsnicethat.com/original_images/Doing_Design_With_Kids_9.jpg?class=w1440"
+          }
+        ]
+      },
+      {
+        "heading": "AI, platforms and security",
+        "items": [
+          {
+            "headline": "Chinese open models now account for 80% of tokens on OpenRouter",
+            "body": "In early 2025 the split was 80% closed and 20% open; by November 2026 it had flipped. DeepSeek V4.1 Flash led with 331 trillion tokens in 30 days, at about 2 cents per million tokens. Closed models still take about 70% of spending on the platform.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91655922/chinas-cheap-ai-models",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_1920,q_auto/wp-cms-2/2026/12/p-1-91655922-chinas-cheap-ai-models-are-threatening-silicon-valleys-business-mode.jpg"
+          },
+          {
+            "headline": "DeepSeek targets a $250 billion valuation in Shanghai listing",
+            "body": "According to Reuters, the company plans to file for its IPO by February 6, 2027 and debut around mid-year, nearly triple the roughly $90 billion of its October round; annualized revenue was $1 billion in September.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
+            "image": "https://media.thenextweb.com/2026/11/deepseek-app-new-chat-screen-smartphone-1920-600.avif"
+          },
+          {
+            "headline": "FLUX maker buys a robotic hands startup",
+            "body": "Black Forest Labs acquired Swiss startup Mimic in a nine-figure deal, Europe's largest robotics startup acquisition; its 60-plus staff form a robotics division in Zurich, and the company plans to sell complete robot systems to manufacturers.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure",
+            "image": "https://media.thenextweb.com/2026/12/black-forest-labs-mimic-robotics-dual-arm-robot-hands-1200.avif"
+          },
+          {
+            "headline": "Photoshop and Acrobat come to Meta's Muse agent",
+            "body": "Muse can now batch-edit product photos, build Instagram carousels and turn contracts into searchable PDFs in the US; Adobe also brings nine apps to Copilot Cowork, expands its Claude connector with image adjustments, and promises local connections for Photoshop, Illustrator, Premiere and After Effects in early 2027.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/adobe-for-muse-copilot-claude-connectors",
+            "image": "https://media.thenextweb.com/2026/12/adobe-for-muse-meta-ai-agent-pdf-screenshot-600.avif"
+          },
+          {
+            "headline": "ChatGPT will pause accounts for 24 hours when users fixate on violence",
+            "body": "Built with the organization Moonshot, the measures include warnings, ending the conversation and temporary account pauses; in tests, accounts with the new protections sent 43% fewer messages signaling risk to others.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot",
+            "image": "https://media.thenextweb.com/2026/10/chatgpt-website-iphone-safari-dark-desk-1200.avif"
+          },
+          {
+            "headline": "Meta blocks rival agent Instinct on WhatsApp from December 14",
+            "body": "The new rule bars general-purpose AI assistants from the WhatsApp Business API; according to its founder, Instinct, which claims millions of users, will remain only in Europe, Brazil and Turkey.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+            "image": "https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/intro-1796942938.jpg"
+          },
+          {
+            "headline": "Google's AI glasses hit stores at $395",
+            "body": "Made with Samsung, Warby Parker and Gentle Monster, Intelligent Eyewear has no display: Gemini uses the camera, microphones and speakers to identify objects and translate. Google says it does not use facial recognition, does not train the model on footage and blurs bystanders' faces.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91655874/i-tried-googles-new-ai-glasses-meta-has-some-serious-competition",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_3840,q_auto/wp-cms-2/2026/12/p-91655874-google-ai-glasses.jpg"
+          },
+          {
+            "headline": "AI attacks hit unemployment systems in 17 US states",
+            "body": "Over six days, at least seven states took their portals offline; officials saw spikes in claims filed in the names of dead people and unusual changes to claimants' email and banking details.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91656211/17-states-hit-ai-attacks-unemployment-systems-causing-some-offline",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_3840,q_auto/wp-cms-2/2026/12/AP26344078496937.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Families, work and consumption",
+        "items": [
+          {
+            "headline": "One in five US mothers living with a partner stays at home",
+            "body": "Pew counts 5.8 million stay-at-home mothers (22%), a share stable since 1990, versus about 1% of fathers; the rate reaches 43% in lower-income households and 10% in upper-income ones, and these mothers spend about 2.7 hours a day on childcare and 4 hours on housework.",
+            "source": "Pew Research Center",
+            "url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
+            "image": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/ST_26.12.10_SAHMoms_featured@2x.png?w=1200&h=628&crop=1"
+          },
+          {
+            "headline": "Tipping holds steady, but 78% find the system ridiculous",
+            "body": "Toast data from about 189,000 restaurants show an average full-service tip of 19.2%, stable over two years, while prices rise (the median hot dog costs $7.75); a Popmenu survey finds 70% feel guilty when they don't tip.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91655771/people-tipping-menu-prices",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,c_fit,w_3840,q_auto/wp-cms-2/2026/12/p-1-91655771-people-tipping-menu-prices.jpg"
+          },
+          {
+            "headline": "Lenders can restrict the iPhones of buyers who miss payments",
+            "body": "Apple's new Managed Financing feature puts the device into \"Restricted Mode,\" with only 11 apps available, such as Phone, Messages and Wallet; for now it applies only through participating resellers in South Africa.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
+            "image": "https://www.engadget.com/img/gallery/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/intro-1796932893.jpg"
+          },
+          {
+            "headline": "How to launch a breakthrough product beyond early adopters",
+            "body": "In HBR, Frank Cespedes and Michael Eckhardt advise focusing on one segment with an urgent problem, delivering the simplest complete solution, starting with a small sales team that knows those buyers and using references from similar customers before expanding.",
+            "source": "Harvard Business Review",
+            "url": "https://hbr.org/2026/12/4-mistakes-to-avoid-when-launching-a-breakthrough-product",
+            "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_10_2279496430-383x215.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-10",
     "date": "2026-12-10",
     "displayDate": "12/10/2026",
