@@ -159,6 +159,8 @@
   .picker .pcreate input:focus{border-color:var(--blue);}
   .picker .pcreate button{flex:0 0 auto;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:#fff;border:none;padding:0 14px;cursor:pointer;}
   .picker .pcreate button:hover{background:var(--blue);}
+  .picker .pdone{display:block;width:100%;margin-top:10px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:var(--blue);color:#fff;border:1px solid var(--blue);padding:11px 16px;cursor:pointer;transition:.12s;}
+  .picker .pdone:hover{background:var(--ink);border-color:var(--ink);}
 
   /* Modal */
   .modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:200;display:flex;align-items:center;justify-content:center;padding:20px;}
@@ -450,7 +452,8 @@
     pickerEl.innerHTML='<h5>Save signal</h5>'+
       '<input class="psearch" placeholder="Search boards..." value="'+attr(pickerQ)+'" oninput="pickSearch(this.value)">'+
       '<div class="plist">'+(!pickerQ?allRow+boardsLabel:'')+rows+'</div>'+
-      '<div class="pcreate"><input placeholder="Create new board..." onkeydown="if(event.key===\'Enter\')pickCreate(this.value)"><button onclick="pickCreate(this.previousElementSibling.value)">Create</button></div>';
+      '<div class="pcreate"><input placeholder="Create new board..." onkeydown="if(event.key===\'Enter\')pickCreate(this.value)"><button onclick="pickCreate(this.previousElementSibling.value)">Create</button></div>'+
+      '<button class="pdone" onclick="closePicker()">Done</button>';
   }
   function pickSearch(v){pickerQ=(v||"").toLowerCase();renderPicker();var si=pickerEl.querySelector(".psearch");si.focus();si.setSelectionRange(si.value.length,si.value.length);}
   function pickToggleAll(){if(isSaved(pickerKey)){deleteSignal(pickerKey);}else{ensureSaved(pickerKey);}renderPicker();render();}
