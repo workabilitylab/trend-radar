@@ -15,6 +15,212 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-14",
+    "date": "2026-12-14",
+    "displayDate": "12/14/2026",
+    "weekday": "Monday",
+    "tag": "MONDAY",
+    "edition": "12/14/2026",
+    "cover": "https://www.yankodesign.com/images/design_news/2026/12/overtones-tortoiseshell-hearing-aids-refuse-to-hide/overtone-010.jpg",
+    "intro": "Overview of design, AI, environment and society since Friday's edition, covering the weekend. In the environment, the idea of taxing data center energy gains ground in the US while unions urge Democrats not to ban these projects, and US natural gas reshapes the global energy map; in design, tortoiseshell hearing aids want to be seen, a glass cafe disappears into Chengdu's landscape and BMW Designworks designs a wheelchair that climbs stairs; in AI, bets on silent speech grow, the White House orders agencies to use AI for their own cyber defense and the memory shortage pushes phone prices up; in society, AI use in job applications worsens the entry-level market, Vance presses CEOs to share AI gains and US homes for sale surpass pre-pandemic levels.",
+    "sections": [
+      {
+        "heading": "Environment, energy and infrastructure",
+        "items": [
+          {
+            "headline": "Taxing data center energy gains steam in the US Congress",
+            "body": "After Senator Elizabeth Warren backed a tax on large data centers' energy use, Rep. Andrea Salinas has already introduced a bill, and Senator Ron Wyden, the incoming Senate Finance chair, is drafting a separate excise tax on these facilities' gross revenues; analysts see a chance of support from both parties.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam",
+            "image": "https://images.axios.com/IBmSqxRReRPorgjdwbn8H_WwLbw=/0x0:1920x1080/1366x768/2026/08/11/1786462823475.jpeg"
+          },
+          {
+            "headline": "Unions warn Democrats: don't ban data centers",
+            "body": "Leaders of the sheet metal workers' and iron workers' unions say backing moratoriums could cost labor support in 2028; some unions joined Blackstone, OpenAI and SoftBank in an alliance citing a poll in which 61% of voters prefer responsible development over bans.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/13/unions-democrats-data-centers",
+            "image": "https://images.axios.com/4lcjEpu77Q964SUJO5ok7IO7yA4=/0x0:1920x1080/1366x768/2026/12/11/1797007566194.jpg"
+          },
+          {
+            "headline": "US natural gas exports could double by 2040",
+            "body": "Rhodium Group estimates US LNG exports could double by 2040, with another 8% to 15% from the new permitting law; the EU quadrupled its US gas purchases between 2021 and 2025. Open questions remain on whether this raises US energy costs and whether gas displaces dirtier fuels abroad.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/12/natural-gas-energy-exports-global-industry",
+            "image": "https://images.axios.com/Ck-CuwM52k9jkZ92bx7iCRHXVyI=/0x0:1920x1080/1366x768/2026/12/11/1797005277998.jpg"
+          },
+          {
+            "headline": "More efficient irrigation doesn't always save water",
+            "body": "Techniques such as dry direct-seeded rice cut water use by up to 40%, but the gains depend on measurement and governance: in Spain, consumption rose 18% to 25% after irrigation was modernized. The piece cites Bayer's DirectAcres program in India, which grew from 3,500 to over 80,000 hectares.",
+            "source": "World Economic Forum",
+            "url": "https://www.weforum.org/stories/food-water-and-clean-air/agricultural-water-savings-can-innovation-deliver-results",
+            "image": "https://assets.weforum.org/cms/images/articles/319330/d204ba7fcf15_2022-10-20t072135z-1114139764-rc29gw9s9s3c-rtrmadp-3-senegal-rice-india.jpg"
+          },
+          {
+            "headline": "Clean label loses its premium and needs certification",
+            "body": "Claims such as \"natural\" and \"free from\" no longer justify a higher price and mainly secure shelf space; rules are tightening, with the EU banning generic environmental claims since September and China barring \"no added\" claims from March 2027. According to Euromonitor, 24% of consumers try to limit ultra-processed foods.",
+            "source": "Euromonitor",
+            "url": "https://www.euromonitor.com/article/from-claims-to-credentials-how-clean-label-earns-its-premium-back",
+            "image": "https://www.euromonitor.com/globalassets/stock-carousel--card/food-and-nutrition/man-with-groceries.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Design, home and objects",
+        "items": [
+          {
+            "headline": "Overtone's hearing aids trade discretion for tortoiseshell frames",
+            "body": "With bio-acetate and titanium frames in tortoiseshell, champagne and slate, the First Edition serves mild to moderate hearing loss and is tuned to each wearer; the founder has worn hearing aids since age 10. The indicative price is £999, with a UK-first launch and more than 5,000 sign-ups.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/13/overtones-tortoiseshell-hearing-aids-refuse-to-hide/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/overtones-tortoiseshell-hearing-aids-refuse-to-hide/overtone-010.jpg"
+          },
+          {
+            "headline": "Curved glass and floating mirrors make a Chengdu lakeside cafe almost disappear",
+            "body": "Chinese studio LZA designed Luner Coffee, an island pavilion in Luxelakes Eco City wrapped in floor-to-ceiling glass; a cylindrical glass courtyard encloses an existing tree and small round mirrors hanging on wires reflect the surrounding greenery.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/13/curved-glass-and-floating-mirrors-make-this-lakeside-cafe-almost-disappear/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/curved-glass-and-floating-mirrors-make-this-lakeside-cafe-almost-disappear/luner_cafe_architecture_01.jpeg"
+          },
+          {
+            "headline": "BMW Designworks designs a wheelchair that climbs stairs",
+            "body": "The PixelWerks One, created by Jeff Rice after his nephew was paralyzed, uses motorized pistons to climb curbs and steps and can raise the user to standing; it has LiDAR, a GPS touchscreen and a climate-controlled seat, with prototypes expected next year.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/146385/The-PixelWerks-One-BMW-Designworks-is-Working-On-a-Hi-Tech-Walking-Wheelchair",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1866246_lead_400_146385_.jpeg"
+          },
+          {
+            "headline": "American homes in 2027: screen-free nooks and color-drenched rooms",
+            "body": "Zillow's trends report shows a 34% rise in listings with tech-free spaces such as reading nooks and vinyl rooms; spa-style bathrooms are up 60%, color-drenched rooms 84%, and jetted tubs are down 9%.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/13/home-design-trends-2027",
+            "image": "https://images.axios.com/0NBGWT6_5boGuzoFQyFKCU98xr4=/0x0:1920x1080/1366x768/2026/12/08/1796753370892.jpeg"
+          },
+          {
+            "headline": "Apple explains why the AirPods equalizer is so simple",
+            "body": "Engineers say the three-band (treble, mids, bass) control in iOS 27 deliberately left out genre presets and multiple saved profiles, keeps overall volume constant and was tuned separately for each H2-chip model.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
+            "image": "https://www.engadget.com/img/gallery/the-airpods-custom-eq-is-simple-apple-says-thats-exactly-what-users-wanted/l-intro-1797016025.jpg"
+          },
+          {
+            "headline": "Belkin's power bank turns its cable into a removable handle",
+            "body": "The BoostCharge 2-in-1 holds 10,000mAh, has a built-in wall plug and a braided USB-C cable that clips into a loop as a handle; it delivers up to 65W from the wall and 30W on battery.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/14/belkins-power-bank-turns-a-charging-cable-into-a-handle-you-can-remove/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/664671/belkin-boostcharge-2-in-1-hybrid-power-bank-10k-01.jpg"
+          },
+          {
+            "headline": "App rebuilds Wikipedia around where you are",
+            "body": "Local Wikipedia, by journalist Ed Jefferson, maps articles within about 1.5 miles (a 30-minute walk), with a local trivia section; it needs no account, shows no ads and keeps your location in the browser.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91646964/local-wikipedia",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91646964-forget-google-maps-this-app-uses-wikipedia-to-surface-interesting-surprises-nearb.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "AI, platforms and security",
+        "items": [
+          {
+            "headline": "Silent speech becomes AI's new interface frontier",
+            "body": "Headphones that read lips by radio, a molar sensor that tracks the tongue (ETH Zurich's InvisiSpeech) and glasses from startups such as Subvocal and Telepath aim to turn unspoken words into commands; accuracy still drops sharply while walking (47.6% for InvisiSpeech) and experts expect clinical and accessibility uses first.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91652738/why-silent-speech-is-ais-new-frontier",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91652738-silent-speech-interfaces.jpg"
+          },
+          {
+            "headline": "White House orders agencies to use AI to find their own weak spots",
+            "body": "Memorandum NSPM-19 requires civilian agencies to use frontier AI models to hunt for vulnerabilities: 30 days to inventory internet-facing systems, 90 to assess risks and a year to replace outdated technology, after at least nine agency breaches in the past month.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense",
+            "image": "https://images.axios.com/QbhrFLMpEIz0lm1Ko_W5r5jci5o=/0x0:4126x2321/1366x768/2026/12/11/1797014917396.jpeg"
+          },
+          {
+            "headline": "Progressives challenge the AI race against China",
+            "body": "In a Council on Foreign Relations speech, Senator Elizabeth Warren proposed chip export controls and international AI safety standards, with penalties such as losing access to US AI infrastructure or the financial system, challenging the consensus on \"winning\" the race.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/13/progressives-ai-arms-race-china-warren",
+            "image": "https://images.axios.com/owNzTJD-psNrJde0B7MBpjHQWqQ=/1366x768/smart/2021/04/26/232728-1619479648582.jpg"
+          },
+          {
+            "headline": "Meta's board to rule on non-consensual smart-glasses recording",
+            "body": "The Oversight Board took two cases about a creator who used Meta glasses to film himself harassing people on UK streets, with over 1 million views; Meta received more than 150 reports and left the videos up. The board has opened public comment.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
+            "image": "https://www.engadget.com/img/gallery/metas-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/l-intro-1797025640.jpg"
+          },
+          {
+            "headline": "AI-driven memory shortage expected to last through 2027",
+            "body": "BCG projects tight DRAM supply through at least 2027, driven by roughly $800 billion in 2026 hyperscaler capex; because HBM needs about 3 times more wafer capacity per bit, phones, cars and industrial systems are squeezed. The firm suggests redesigning products and simplifying portfolios.",
+            "source": "BCG",
+            "url": "https://www.bcg.com/publications/2026/dram-memory-chip-shortage-response",
+            "image": "https://web-assets.bcg.com/dims5/strip/true/crop/2880x1512+0+54/resize/1200x630!/format/webp/quality/80/?url=http%3A%2F%2Fboston-consulting-group-brightspot.s3.amazonaws.com%2F6c%2Fbd%2F9848dece4a4182fd97bf899b6bb0%2Fmanaging-the-memory-shortage-in-the-age-of-ai.jpg&sig=9eb5e3d78549e8315594c9ae5e8d62c0e6fe84f1a61a76014a3fb5f7f789ca8a"
+          },
+          {
+            "headline": "Xiaomi warns phones will keep getting pricier",
+            "body": "In the week Google's Gemini glasses ($395) hit stores and Huawei and Xiaomi launched new flagships, Xiaomi president Lu Weibing said memory prices rose 400% this year and devices will keep getting more expensive, with premium models already above $1,500.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/phone-launches-gemini-glasses-huawei-pura-x-max-xiaomi-18",
+            "image": "https://media.thenextweb.com/2026/12/huawei-pura-x-max-folded-and-open.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Society, work and consumption",
+        "items": [
+          {
+            "headline": "AI in job applications explains part of the entry-level hiring drop",
+            "body": "MIT researchers estimate that AI use in résumés and cover letters explains about one-fifth of the decline in entry-level hiring since 2023 through \"signal erosion\": the texts reveal less about candidates. Glassdoor data shows online applications falling from 72% to 59% of hires.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91657189/the-entry-level-job-market-is-abysmal-this-is-making-it-even-worse",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91657189-the-entry-level-job-market-is-abysmal-this-is-making-it-even-wors.jpg"
+          },
+          {
+            "headline": "Vance presses CEOs to share AI gains with workers",
+            "body": "Speaking to more than 250 Business Roundtable leaders, Vice President JD Vance warns of a \"revolution\" if AI gains stay concentrated and rejects universal basic income in favor of worker ownership stakes.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
+            "image": "https://images.axios.com/I2_Y9rcvkkrap0CbuXHiMaWj8QI=/0x656:8182x5258/1366x768/2026/12/12/1797042947731.jpg"
+          },
+          {
+            "headline": "Religion shapes the size of American families",
+            "body": "According to Pew's Religious Landscape Study, Latter-day Saints average 3.1 children, versus a national average of 2.0 and 1.2 among atheists and agnostics; 35% of Latter-day Saints aged 30 and older have had four or more children, versus 13% of all adults.",
+            "source": "Pew Research Center",
+            "url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
+            "image": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.11_ReligiousDiffChildren_featured.jpg?w=1200&h=628&crop=1"
+          },
+          {
+            "headline": "Six unexpected ways your data is being collected",
+            "body": "Smart TVs log what you watch to sell ads, GM's OnStar sold location data that raised some drivers' insurance rates and the Kroger chain profiles about 63 million households; the piece suggests turning off TVs' content recognition and using data deletion rights.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2338795/unexpected-ways-companies-and-organizations-collect-data/",
+            "image": "https://www.engadget.com/img/gallery/6-unexpected-ways-companies-and-organizations-are-collecting-your-data/l-intro-1796640223.jpg"
+          },
+          {
+            "headline": "Companies need to stop protecting high-performing bullies",
+            "body": "The piece gathers evidence against tolerating abusive top performers: in a McKinsey survey of nearly 15,000 employees, toxic behavior was the strongest predictor of intent to quit, and SHRM estimates rudeness costs US businesses $2.1 billion a day.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91655264/stop-protecting-high-performing-bullies",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/p-1-91655264-high-performing-bullies.jpg"
+          },
+          {
+            "headline": "US homes for sale surpass pre-pandemic levels",
+            "body": "November had 1.16 million active listings, up 8.3% year over year and 1.6% above November 2019, the first time since the pandemic; 21 states are now above 2019 levels and buyers are gaining negotiating power.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91657257/housing-market-inventory-finally-hits-important-threshold-and-heres-where",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-2-91657257-national-housing-market-inventory-threshold.jpg"
+          },
+          {
+            "headline": "Holiday meals cost far more than five years ago",
+            "body": "Official data show groceries up 22% and restaurant meals up 28% between October 2021 and October 2026, with beef up 29% and coffee 40%; diesel, 44% pricier since February due to the Iran war, is squeezing farm incomes.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/12/holiday-meals-cost-pinpoint"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-11",
     "date": "2026-12-11",
     "displayDate": "12/11/2026",
