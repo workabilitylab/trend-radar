@@ -15,6 +15,204 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-15",
+    "date": "2026-12-15",
+    "displayDate": "12/15/2026",
+    "weekday": "Tuesday",
+    "tag": "TUESDAY",
+    "edition": "12/15/2026",
+    "cover": "https://www.yankodesign.com/images/design_news/2026/12/onion-skins-become-lampshades-without-losing-their-natural-texture/circular-skin-01.jpg",
+    "intro": "Overview of design, AI, environment and society over the last 24 hours. In the environment, the World Economic Forum's first-mover buyers coalition tallies $19 billion in demand for low-carbon products, US electric bills climb with data centers and onion skins become lampshades; in design, Coca-Cola revives a 1969 symbol, offices bet on staircases to spark encounters and Maserati brings back the mechanical key; in AI, OpenAI pitches new regulatory agencies, the G20 heads for light-touch rules and the UK forces Meta to open WhatsApp to rivals; in society, a UN panel lists AI risks to children, dictionaries pick words of the year shaped by AI anxiety and Obamacare loses a fifth of its enrollees.",
+    "sections": [
+      {
+        "heading": "Environment, energy and materials",
+        "items": [
+          {
+            "headline": "First-mover buyers coalition tallies $19 billion in green demand",
+            "body": "A new World Economic Forum brief with BCG shows First Movers Coalition members have made more than 125 commitments and signed more than 170 deals, which could generate over $19 billion in demand for low-carbon products by 2030 across materials, transport and carbon removal.",
+            "source": "World Economic Forum",
+            "url": "https://www.weforum.org/publications/first-movers-coalition-impact-brief",
+            "image": "https://assets.weforum.org/cms/images/reports/8304/ddb1b3b5aee3_cropped-f3872922442c-495536-thumbnail-cover-landscape.jpg"
+          },
+          {
+            "headline": "Why US electric bills have risen so much",
+            "body": "US residential electricity prices rose 10.9% from 2024 to 2026, according to the Energy Information Administration; the author saw his rate climb from 10.59 to 12.08 cents per kWh in a year and points to grid upgrades and data center demand as the main drivers, more than natural gas.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/heres-why-your-electric-bills-have-gone-up-so-much-like-mine-have-298220",
+            "image": "https://images.theconversation.com/files/777437/original/file-20261209-76-nlw328.jpg"
+          },
+          {
+            "headline": "A smoke alarm with an expiry date exposes the design of e-waste",
+            "body": "The author had to replace an entire Google Nest Protect ($120) just because its carbon monoxide sensor expired, fixed a microwave for $11.89 and could not reseal an electric toothbrush; the piece argues design decides whether a device becomes e-waste.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581",
+            "image": "https://images.theconversation.com/files/774334/original/file-20261125-62-nhubqi.jpg"
+          },
+          {
+            "headline": "Onion skins become lampshades",
+            "body": "Studio Kloak's Circular Skins project turns onion skins into a prototype biopolymer, mixed with gelatin, glycerin and sorbitol, for sculptural lampshades that keep their natural texture; the studio has not yet published how long the material takes to biodegrade.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/15/onion-skins-become-lampshades-without-losing-their-natural-texture/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/onion-skins-become-lampshades-without-losing-their-natural-texture/circular-skin-01.jpg"
+          },
+          {
+            "headline": "A Wuhan building designed to grow wilder over time",
+            "body": "RAD+ar's Grotto Observation Park stacks circular layers with planting areas expected to become overgrown; it houses park offices, public restrooms, a garden gallery and a coffee shop, and collects rainwater for irrigation.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/14/this-sculptural-building-in-china-is-designed-to-grow-wilder-and-more-beautiful-with-time/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/this-sculptural-building-in-china-is-designed-to-grow-wilder-and-more-beautiful-with-time/Grotto_observation_park_architecture_01.jpg"
+          },
+          {
+            "headline": "Shareholders approve Trump Media merger with fusion firm",
+            "body": "More than 98.8% of votes backed the all-stock merger with TAE Technologies, announced in December 2025 at over $6 billion; each side will hold 49.5% of the combined company, though TAE remains years away from a viable commercial reactor.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/trump-media-tae-fusion-merger-approved",
+            "image": "https://media.thenextweb.com/2026/12/tmtg-truth-social-logos-phone-screen-1200.avif"
+          }
+        ]
+      },
+      {
+        "heading": "Design, brands and spaces",
+        "items": [
+          {
+            "headline": "A nearly 60-year-old detail made Coke's rebrand work",
+            "body": "Reviving the 1969 Arden Square symbol was key to the new identity, according to company executives; Trademark Coca-Cola and Coca-Cola Zero Sugar sales grew 16% in Q3 2026.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91657314/coke-rebrand-detail-arden-square",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/i-3-91655070-coca-cola-arden-square.jpg"
+          },
+          {
+            "headline": "Why every video podcast now has wooden slats behind it",
+            "body": "Slat panels became the default video podcast backdrop because they are cheap and easy to install, some under $70 for 30 square feet; podcasts earned $9.2 billion globally in 2025, up 23%.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91655660/why-every-video-podcast-looks-the-same-now",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/i-1-91655660-why-every-podcast-looks-the-same.jpg"
+          },
+          {
+            "headline": "Tech offices want you to take the stairs",
+            "body": "Tech companies are adding feature staircases between high-traffic areas to spark chance encounters across teams, and designers say clients increasingly request them in the original brief.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91656262/tech-offices-want-you-to-take-the-stairs",
+            "image": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/02-91656262-staircases.jpg"
+          },
+          {
+            "headline": "Maserati concept brings back the mechanical key and hides the screen",
+            "body": "The four-seat Tridente, with four gullwing doors, was unveiled at Maserati Day in Modena with a mechanical key and a retractable screen; no price, powertrain or launch timing was given.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/14/maseratis-tridente-concept-brings-back-the-mechanical-key-and-makes-its-screen-disappear/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/maseratis-tridente-concept-brings-back-the-mechanical-key-and-makes-its-screen-disappear/maserati_tridente_concept_1.jpg"
+          },
+          {
+            "headline": "Apple's redesigned Health app debuts with a longevity tab",
+            "body": "With iOS 27.3 the app adds an Insights tab with Apple Intelligence summaries that update through the day and a Longevity tab estimating a \"Health Age\" from Apple Watch data, plus on-device fitness tests and routine lab results.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
+            "image": "https://www.engadget.com/img/gallery/apples-redesigned-health-app-is-here-as-ios-27-3-goes-live/intro-1796670757.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "AI, platforms and regulation",
+        "items": [
+          {
+            "headline": "OpenAI pitches new US and global AI agencies",
+            "body": "Sam Altman and Greg Brockman are heading to Washington to pitch a dedicated federal AI agency, with an international counterpart, that would set limits on the most powerful systems and inspect their development; in California, SB 27 would cap the biggest developers' computing power.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+            "image": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg"
+          },
+          {
+            "headline": "G20 warns of AI risks but heads for light-touch rules",
+            "body": "At the Miami summit, Finnish President Alexander Stubb warned of a possible AI catastrophe within six months while Trump stressed winning the race; draft materials follow the US-backed Carolina Principles, with sector-specific rules and no new regulators.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/g20-leaders-ai-warnings-light-touch-rules",
+            "image": "https://media.thenextweb.com/2026/12/g20-family-photo-f22-flyover-doral-sign-600.avif"
+          },
+          {
+            "headline": "UK orders Meta to open WhatsApp to rival AI agents",
+            "body": "The UK Competition and Markets Authority ordered that assistants other than Meta's Muse be allowed on WhatsApp while it investigates possible abuse of dominance; the European Commission imposed a similar requirement in June.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+            "image": "https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/intro-1797302228.jpg"
+          },
+          {
+            "headline": "AI-powered hackers breach NASA and dozens of US agencies",
+            "body": "Two attackers used AI tools and a Microsoft IIS flaw to hit NASA, the Energy Department, the Patent Office and about 80 other bodies; Infrawatch counted 81 government servers compromised in under 13 hours, Reuters reports.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/ai-hacks-nasa-us-agencies-microsoft-iis",
+            "image": "https://media.thenextweb.com/2026/12/hooded-figure-silhouette-code-screens-600.avif"
+          },
+          {
+            "headline": "Meta planned to spend up to $80 million on books to train AI",
+            "body": "Court documents on \"Project Vellum\" show employees discussing buying 1 million books over two weeks, after a ruling suggested training on pirated books was likely illegal.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
+            "image": "https://www.engadget.com/img/gallery/court-docs-detail-metas-plans-to-buy-millions-of-dollars-worth-of-books-for-ai-training/intro-1797281697.jpg"
+          },
+          {
+            "headline": "ChatGPT can now use your computer while you talk it through",
+            "body": "Skydive, the upgraded computer-use feature, is 17 times faster by streaming video and audio to the GPT-6.1 Terra model; for now it is Pro-only on the macOS app and draws from the same weekly allowance.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+            "image": "https://www.engadget.com/img/gallery/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/intro-1797273979.jpg"
+          },
+          {
+            "headline": "Brazil's lower house passes law against Big Tech abuses",
+            "body": "Bill PL 4.675/2025 lets antitrust regulator Cade impose rules on large digital platforms and now goes to the Senate; a separate 5% tax on platforms' Brazilian gross revenue was approved on December 11.",
+            "source": "The Conversation Brasil",
+            "url": "https://theconversation.com/camara-aprova-lei-para-inibir-praticas-abusivas-das-big-techs-contra-a-concorrencia-298561",
+            "image": "https://images.theconversation.com/files/777858/original/file-20261210-62-a2g1ns.JPG"
+          }
+        ]
+      },
+      {
+        "heading": "Society, work and consumption",
+        "items": [
+          {
+            "headline": "UN panel lists 10 AI risks to children's rights",
+            "body": "The UN's independent scientific panel on AI flags sexual exploitation, harmful content and emotional dependence on chatbots, noting systems are rarely designed for children even though 72% of European kids aged 9 to 16 have used generative AI.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/un-panel-10-ai-risks-children-rights",
+            "image": "https://media.thenextweb.com/2026/11/un-palais-des-nations-geneva-flag-alley-600.avif"
+          },
+          {
+            "headline": "AI anxiety defines the words of the year",
+            "body": "Merriam-Webster chose \"agency,\" Cambridge picked \"human\" and Oxford went with \"slopaganda,\" all reflecting unease over AI's rapid rise.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/14/ai-human-words-of-the-year",
+            "image": "https://images.axios.com/tNqrPAW9qCXdCfVlou9pVGTKFQk=/1366x768/smart/2025/04/23/163631-1745426191566.jpg"
+          },
+          {
+            "headline": "Workers turn to Claude for advice and creative thinking",
+            "body": "Anthropic data show that in October 28% of work-related Claude conversations involved creative thinking or advice; computer-work tasks fell from over 25% to 12%, while information-gathering rose from 2% to 12%.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/15/ai-anthropic-claude-work"
+          },
+          {
+            "headline": "Fear may be undermining your AI transformation",
+            "body": "Harvard's Amy Edmondson says employees feel pressure to show AI fluency while fearing for their jobs, and urges leaders to normalize uncertainty, treat resistance as information and make job loss discussable.",
+            "source": "Harvard Business Review",
+            "url": "https://hbr.org/2026/12/is-fear-undermining-your-ai-transformation",
+            "image": "https://hbr.org/resources/images/article_assets/2026/12/27ac6f4c-f8fa-4faa-a52b-53ef39a5c2b9-383x215.jpg"
+          },
+          {
+            "headline": "Food deserts fight back with co-ops and design",
+            "body": "About 19 million Americans live in food deserts; community-owned markets such as SunCoast Market, Gem City Market (5,000 member-owners, above a 3,000 goal) and Berkshire Food Co-op use design to build local identity.",
+            "source": "Fast Company",
+            "url": "https://www.fastcompany.com/91643347/how-communities-in-food-deserts-are-fighting-back-through-design"
+          },
+          {
+            "headline": "Affordable Care Act exchanges shrink 21%",
+            "body": "Enrollment fell from 25.2 million to 20 million in a year, the largest drop since the marketplaces opened, as enhanced subsidies expired; benchmark premiums for 2027 rise 13%, after a 26% jump the year before.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/15/affordable-care-act-exchanges-shrinking",
+            "image": "https://images.axios.com/O9FmNPQCwWBIg4KxJMBytZFo1i0=/1366x768/smart/2023/09/22/210445-1695416685321.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-14",
     "date": "2026-12-14",
     "displayDate": "12/14/2026",
