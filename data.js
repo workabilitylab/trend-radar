@@ -15,6 +15,192 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-16",
+    "date": "2026-12-16",
+    "displayDate": "12/16/2026",
+    "weekday": "Wednesday",
+    "tag": "WEDNESDAY",
+    "edition": "12/16/2026",
+    "cover": "https://www.yankodesign.com/images/design_news/2026/12/swedish-guest-house-gives-every-room-its-own-garden-exit/guest-house-01.jpg",
+    "intro": "Overview of design, AI, environment and society over the last 24 hours. In the environment, a new partnership aims to move emerging economies off coal, king tides return to California for Christmas and vacant lots turned green spaces cut crime for a decade; in design, a Swedish guest house gives every room its own garden exit and a Japanese fire pit breaks down into four pieces; in AI, four US states sue the major AI companies seeking a halt to new models, The New York Times signs a deal with Google and circuit board prices surge; in society, for the first time most Americans prefer government-run health care and holiday bonuses shrink.",
+    "sections": [
+      {
+        "heading": "Environment, energy and cities",
+        "items": [
+          {
+            "headline": "New partnership aims to move emerging economies off coal",
+            "body": "Everise Energy Partners, backed by the Rockefeller Foundation, the IKEA Foundation and the Growald Climate Fund, is working on 21 deals in 12 countries covering about 17 GW of existing or planned coal power, and aims for roughly 20 coal-to-clean transitions a year. Outside the OECD, coal generation reached 8,653 TWh in 2025.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/15/push-countries-kick-coal",
+            "image": "https://images.axios.com/NN_HWl6COUgrJ6Iw7cWpwWjuzGk=/0x0:1920x1080/1366x768/2026/12/15/1797350048385.jpg"
+          },
+          {
+            "headline": "King tides return to California for Christmas, supercharged by El Niño",
+            "body": "The Dec. 23-25 tides could push San Francisco's high tide to 7.2 feet, or 8 feet if El Niño repeats its November effect; local sea level has risen 8 to 9 inches in a century, and NOAA projects 55 to 85 days of high-tide flooding a year by 2050.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/king-tides-are-returning-to-california-for-christmas-heres-how-el-nino-storms-and-sea-level-rise-combine-to-supercharge-the-damage-299049",
+            "image": "https://images.theconversation.com/files/778115/original/file-20261211-62-t2rxm5.jpg?ixlib=rb-4.1.1&rect=0%2C440%2C4961%2C2480&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "Vacant lots turned green spaces cut crime for a decade",
+            "body": "In Philadelphia, clearing empty lots, planting grass and trees and adding low wooden fences cut nearby crime by 3.1% over 18 months; a follow-up study shows a drop of about 9% over ten years, including violent crime, and most lots are still green.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/greening-vacant-philly-lots-can-reduce-neighborhood-crime-for-a-decade-or-more-297967",
+            "image": "https://images.theconversation.com/files/778111/original/file-20261211-62-vlvlut.jpg?ixlib=rb-4.1.1&rect=0%2C679%2C6048%2C3024&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "Land allocation in the Amazon is a racial issue",
+            "body": "UFPA researchers note there are 101 million hectares of unallocated public land in Brazil's Legal Amazon and show that in the Campo Verde district (Itaituba, Pará), with 146 rural properties across 14,500 hectares, only one Black family owned land.",
+            "source": "The Conversation Brasil",
+            "url": "https://theconversation.com/destinacao-de-terras-na-amazonia-e-uma-questao-racial-298428",
+            "image": "https://images.theconversation.com/files/778403/original/file-20261214-62-3mbl7c.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C5040%2C2520&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "Old power banks don't belong in the regular trash",
+            "body": "Lithium batteries can catch fire when garbage trucks crush them and can release toxic gases; the guide points to drop-off points at retailers, manufacturer take-back programs and municipal hazardous waste sites, including for swollen units.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash/",
+            "image": "https://www.engadget.com/img/gallery/why-you-should-never-throw-your-old-power-banks-in-the-trash/l-intro-1796805355.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Design, products and mobility",
+        "items": [
+          {
+            "headline": "Swedish guest house gives every room its own garden exit",
+            "body": "In Abbekås, studio DinellJohansson lined up the rooms of a 753 sq ft house so each has a direct door to the garden without passing through the others; every room has a washstand with a built-in minibar, and the roof carries solar panels that were part of the original concept.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/15/swedish-guest-house-gives-every-room-its-own-garden-exit/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/swedish-guest-house-gives-every-room-its-own-garden-exit/guest-house-01.jpg"
+          },
+          {
+            "headline": "Portable fire pit breaks down into four iron pieces",
+            "body": "Designer Akira Nakagomi's Play Metal Fire Place weighs about 4.9 pounds, assembles in around 10 seconds without tools and packs into a bundle 0.6 inches thick; it burns firewood or charcoal.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/15/this-portable-fire-pit-comes-apart-so-its-easier-to-pack-after-camping/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/this-portable-fire-pit-comes-apart-so-its-easier-to-pack-after-camping/play-metal-fire-place-02.jpg"
+          },
+          {
+            "headline": "Credit card-shaped tracker helps you find your wallet",
+            "body": "Statik's SmartCard Incognito is 0.07 inches thick, has a Qi-rechargeable battery rated for up to 11 months, IPX8 water resistance, and works with Apple Find My or Google Find Hub, one at a time.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/15/smartcard-incognito-looks-like-a-credit-card-but-helps-find-your-wallet/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/smartcard-incognito-looks-like-a-credit-card-but-helps-find-your-wallet/statik-smartcard-incognito-01.jpg"
+          },
+          {
+            "headline": "Drone airline raises €10.4 million and targets a 100-aircraft fleet",
+            "body": "Dortmund-based Morpheus Logistik flies 14 aircraft with six pilots, has logged more than 10,000 km and plans to reach about 100 unmanned aircraft in two to three years, entering Austria, Italy and Spain by mid-2027.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/morpheus-drone-airline-10-4m-funding-dortmund",
+            "image": "https://media.thenextweb.com/2026/12/norman-koerschulte-morpheus-logistik-ceo.jpg"
+          },
+          {
+            "headline": "Apple starts shipping Mac minis assembled in Houston",
+            "body": "The first units assembled at the Texas campus, with components sourced worldwide, reach US customers next week; Apple plans to invest more than $60 billion in Texas through 2028.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2346689/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/",
+            "image": "https://www.engadget.com/img/gallery/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/l-intro-1797350340.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "AI, platforms and regulation",
+        "items": [
+          {
+            "headline": "Four states sue AI giants and seek a halt to new models",
+            "body": "Attorneys general from Rhode Island, New Mexico, Kentucky and New Hampshire are suing OpenAI, Anthropic, Google, Meta, SpaceX, DeepSeek and Alibaba, citing 16 whistleblowers and experts; they seek an injunction to stop training new models and to devote at least 10% of compute to safety research. These are unproven allegations.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+            "image": "https://images.axios.com/fIz60kOHofiOMi39AuYJed3rTYA=/0x0:1280x720/1366x768/2026/12/16/1797386883834.jpg"
+          },
+          {
+            "headline": "AI's \"beat China\" doctrine starts to crack",
+            "body": "The US tightened Chinese access to advanced Nvidia chips, including in overseas data centers, yet hundreds of thousands of chips remain in China; DeepSeek researchers estimate China's lag could widen from three-to-six months to nine if distillation is curbed.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety",
+            "image": "https://images.axios.com/pTGKS4Lg0lhz3wz3TpSo6MGsYKM=/0x0:1280x720/1366x768/2026/12/15/1797294548677.jpg"
+          },
+          {
+            "headline": "The New York Times signs an AI content deal with Google",
+            "body": "The multiyear deal lets Google show summaries and short excerpts from the paper and train models on its text; Google says more than 400 publications are in its program, and a similar Times deal with Amazon is reportedly worth $20 to $25 million a year.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+            "image": "https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/l-intro-1797362982.jpg"
+          },
+          {
+            "headline": "Gemini can now operate your Mac for free",
+            "body": "Computer use in the Gemini Mac app, previously paid, reaches free users 18 and older in the US, India, Japan and Korea; Gemini works in the background without taking over the cursor and asks for confirmation on sensitive actions.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+            "image": "https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg"
+          },
+          {
+            "headline": "Google's Lyria 4 lets musicians edit just one section of a track",
+            "body": "The model generates songs from 45 seconds to five minutes at 48kHz, arrives in Flow Music with a free tier and marks every track with the invisible SynthID watermark; anyone uploading audio must confirm they hold the rights.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/google-lyria-4-flow-music-song-editing-synthid",
+            "image": "https://media.thenextweb.com/2026/12/google-flow-music-lyria-4-header.jpg"
+          },
+          {
+            "headline": "Goodfire raises $200 million to understand how AI thinks",
+            "body": "The interpretability company is now valued at $2.1 billion, up from $1.25 billion in February, and will spend at least $10 million reverse-engineering an Alibaba Qwen model.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability",
+            "image": "https://media.thenextweb.com/2026/10/ai-orange-neon-sign-dark-circuit-wall.jpg"
+          },
+          {
+            "headline": "Software vendors are the weak link in AI-resistant encryption",
+            "body": "According to Gimble, about 94% of 1,669 companies rely on at least one vendor lacking support for the new standards; nine in ten Fortune 500 companies have already upgraded, but Stripe's and GitHub's APIs have not.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors",
+            "image": "https://images.axios.com/1aCugCeTMn2nwFYjAsHXJ-h-G14=/1366x768/smart/2023/06/02/000242-1685664162350.jpg"
+          },
+          {
+            "headline": "US now requires export licenses for four quantum and chip technologies",
+            "body": "The Commerce Department rule, in force since Dec. 15, covers helium cooling systems with at least 1,500 W at 4.5 K; the government expects about 100 extra license applications a year.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/quantum-export-controls-helium-cooling-backside-power-chips",
+            "image": "https://media.thenextweb.com/2026/11/quantum-computer-cryostat-gold-plates.jpg"
+          },
+          {
+            "headline": "AI pushes circuit board prices up 31% in a month",
+            "body": "The US producer price index shows a rise of more than 31% in November for printed circuit boards and assemblies, driven by AI servers, while cheaper energy eased other input costs.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/16/ai-inflation-printed-circuit",
+            "image": "https://images.axios.com/BA58TGdTh0Bs6fBIhXResIyjdws=/0x3:1344x759/1366x768/2026/12/15/1797356067900.png"
+          }
+        ]
+      },
+      {
+        "heading": "Society, work and health",
+        "items": [
+          {
+            "headline": "For the first time, most Americans prefer government-run health care",
+            "body": "Gallup finds 53% favor a government-run system versus 42% for private insurance, a first since 2001; the partisan gap hits 68 points and independents reach a record 55%.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026",
+            "image": "https://images.axios.com/SfMGleRKlFm-c2cXAkusLbmWjTs=/0x0:1344x756/1366x768/2026/12/15/1797362939589.png"
+          },
+          {
+            "headline": "Holiday bonuses shrink as the job market toughens",
+            "body": "Holiday bonus mentions on Glassdoor fell from 8.48 per 10,000 reviews in 2021 to 4.87 in 2026, the lowest level, and 7% of mentions describe a cut, up from 3.3% in 2020-2022.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay",
+            "image": "https://images.axios.com/qQIVHoX3m_LUaDCf47TRlKGt8T0=/0x0:1600x900/1366x768/2026/12/15/1797364705169.png"
+          },
+          {
+            "headline": "Children's e-bike and e-scooter injuries surge",
+            "body": "A study of more than 13,000 cases across six US pediatric health systems shows e-bike injuries growing about 33% every quarter; children hurt on these vehicles are at least twice as likely to be severely injured, and 1 in 10 had a brain injury.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/e-bike-and-e-scooter-injuries-in-children-rising-sharply-across-the-us-new-research-298193",
+            "image": "https://images.theconversation.com/files/778492/original/file-20261214-62-ql5aj5.jpg?ixlib=rb-4.1.1&rect=0%2C255%2C8163%2C4081&q=45&auto=format&w=1356&h=668&fit=crop"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-15",
     "date": "2026-12-15",
     "displayDate": "12/15/2026",
