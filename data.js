@@ -15,6 +15,213 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-17",
+    "date": "2026-12-17",
+    "displayDate": "12/17/2026",
+    "weekday": "Thursday",
+    "tag": "THURSDAY",
+    "edition": "12/17/2026",
+    "cover": "https://www.yankodesign.com/images/design_news/2026/12/a-student-designed-ar-surgical-loupes-with-a-see-through-hud-that-could-change-medicine-forever/optivision_ar_1.jpeg",
+    "intro": "Overview of design, AI, environment and society over the last 24 hours. In the environment, the rush to build gas plants for data centers proves huge and speculative, the warmest US fall on record threatens a white Christmas and a Danish startup bets on AI containers instead of giant data centers; in design, a Korean student creates augmented reality surgical loupes and the US Senate approves a ban on cars from Chinese automakers; in AI, Google agrees to pay $1 billion in a child privacy case, Photoshop gets a switch to turn off generative AI and Asian models dominate AI-generated video; in society, half of Americans fear an AI takeover and GLP-1 drugs force clothing retailers to rethink return policies.",
+    "sections": [
+      {
+        "heading": "Environment, energy and cities",
+        "items": [
+          {
+            "headline": "The rush to build gas plants for data centers is huge and speculative",
+            "body": "The Environmental Integrity Project counted 130 gas plants proposed to power data centers as of mid-November, totaling 191 GW, up 76% since April; according to Occam Edge, 74% of large projects with on-site gas are \"stuck,\" versus 43% of grid-connected ones.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/16/ai-gas-buildout-large-speculative",
+            "image": "https://images.axios.com/3_pbayRs-5WtN0mJ3WBYdzaYoLI=/0x0:1920x1080/1366x768/2026/12/15/1797373099284.jpg"
+          },
+          {
+            "headline": "Snow drought threatens a white Christmas in the US",
+            "body": "Fall 2026 was the warmest on record in the Lower 48, averaging 58.3°F, 4.7°F above the 20th-century average; Burlington, Vermont, had its latest first measurable snowfall ever, on Dec. 7.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/will-a-snow-drought-grinch-steal-your-white-christmas-299225",
+            "image": "https://images.theconversation.com/files/778796/original/file-20261215-62-rovtvy.jpeg?ixlib=rb-4.1.1&rect=0%2C583%2C4032%2C2016&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "Danish startup swaps giant data centers for AI containers",
+            "body": "Granite unveiled its first AI container near Copenhagen, a bet on small, distributed sites amid growing energy demand; its European rollout is funded by a €1.5M loan from the state fund EIFO, and it is testing inference chips from Axelera AI.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/granite-distributed-ai-infrastructure-axelera",
+            "image": "https://media.thenextweb.com/2026/12/granite-ai-container-office-campus-render.jpg"
+          },
+          {
+            "headline": "Factory-inspired park pavilion charges your phone with solar power",
+            "body": "Designer Michael Jantzen proposes a steel structure with a solar panel on top, batteries inside four yellow cylindrical seats and a light hanging above each seat.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/16/this-factory-inspired-park-pavilion-could-charge-your-phone-with-solar-power/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/this-factory-inspired-park-pavilion-could-charge-your-phone-with-solar-power/the-factory-art-installation-concept-03.jpg"
+          },
+          {
+            "headline": "Growing food on the Moon or Mars is harder than it seems",
+            "body": "The challenge is no longer getting plants to grow in space but building reliable farming systems that recycle water and nutrients with little available power; lighting and climate control use a lot of energy, and human oversight is still needed.",
+            "source": "The Conversation Brasil",
+            "url": "https://theconversation.com/cultivar-alimentos-na-lua-ou-em-marte-pode-ser-bem-mais-dificil-do-que-se-pensa-299252",
+            "image": "https://images.theconversation.com/files/778808/original/file-20261210-62-jkbrq0.jpg?ixlib=rb-4.1.1&rect=0%2C670%2C5568%2C2784&q=45&auto=format&w=1356&h=668&fit=crop"
+          }
+        ]
+      },
+      {
+        "heading": "Design, products and mobility",
+        "items": [
+          {
+            "headline": "Student designs augmented reality surgical loupes",
+            "body": "OptiVision AR, by MyeongHoon Cheon (Yeungnam University product design club), uses two forehead cameras to magnify the surgical field 3x to 4x and show it on a transparent OLED; in a survey of 93 surgeons, 40% named limited field of view as the main drawback of current loupes.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/16/a-student-designed-ar-surgical-loupes-with-a-see-through-hud-that-could-change-medicine-forever/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/a-student-designed-ar-surgical-loupes-with-a-see-through-hud-that-could-change-medicine-forever/optivision_ar_1.jpeg"
+          },
+          {
+            "headline": "Rotating sculpture beside a stone church hides a star",
+            "body": "\"Iteration,\" by Spanish artist SpY, is a permanent kinetic sculpture beside the church in Orrouy, northern France, whose pieces rotate and overlap depending on where the visitor stands; the project spent months in review with heritage authorities and is part of the Monumental Valois program.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/16/a-rotating-sculpture-beside-a-stone-church-has-a-hidden-star/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/a-rotating-sculpture-beside-a-stone-church-has-a-hidden-star/iteration-01.jpg"
+          },
+          {
+            "headline": "Scamp's off-road trailer fits a queen bed and a bathroom",
+            "body": "The Scamp X Summit is 16 feet long, with a dry weight from 2,160 pounds and a starting price of $39,995; the rear table doubles as something else, and AC with a heat pump costs $2,800 extra.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/16/scamps-off-road-camper-fits-a-queen-bed-without-skipping-the-bath/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/scamps-off-road-camper-fits-a-queen-bed-without-skipping-the-bath/summit-01.jpg"
+          },
+          {
+            "headline": "Smart mattress cover warms your feet without heating the bed",
+            "body": "OVAL Adapt splits the bed into four independently controlled zones, fits mattresses 9.5 to 15.7 inches thick and will have early-bird prices of $2,040 (queen) or $2,240 (king), with orders opening Jan. 25, 2027.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/16/warm-feet-without-a-hot-bed-oval-adapts-smart-mattress-cover/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/warm-feet-without-a-hot-bed-oval-adapts-smart-mattress-cover/oval-home-01.jpg"
+          },
+          {
+            "headline": "Photoshop gets a switch to turn off generative AI",
+            "body": "A new setting disables Generative Fill, Remove and Expand while keeping tools like Subject Select; it requires Photoshop 28.1 or updated Lightroom and is coming to Illustrator, InDesign, Premiere and After Effects. The move follows The New York Times asking freelance photographers to stop using Photoshop.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+            "image": "https://www.engadget.com/img/gallery/adobe-photoshop-now-has-an-ai-killswitch-for-those-who-just-arent-feeling-it/l-intro-1797440919.jpg"
+          },
+          {
+            "headline": "US Senate approves ban on cars from Chinese automakers",
+            "body": "The Connected Vehicle Security Act of 2026 would bar these vehicles through at least 2042; the Senate version tolerates foreign ownership above 25% through the end of 2029 and above 20% from 2030, versus 5% in the House text, which matters for brands like Mercedes-Benz, about 20% Chinese-owned.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+            "image": "https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "AI, platforms and regulation",
+        "items": [
+          {
+            "headline": "Google to pay $1 billion to settle AI and child privacy case",
+            "body": "It is the largest financial settlement ever under the Children's Online Privacy Protection Act (COPPA), above TikTok's $400 million this year; Google will also let parents and schools use search without Gemini or AI Overviews.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+            "image": "https://www.engadget.com/img/gallery/google-has-agreed-to-pay-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/l-intro-1797444291.jpg"
+          },
+          {
+            "headline": "Asian models dominate studios' AI-generated video",
+            "body": "On the Magnific platform, Seedance went from 16% to 75% of film and TV studios' video generations between late 2025 and Q3 2026; in October, Asian models made 92.8% of all AI video on the platform.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez",
+            "image": "https://media.thenextweb.com/2026/12/mario-lopez-magnific-chief-data-officer-portrait.jpg"
+          },
+          {
+            "headline": "OWASP releases draft risk list for personal AI agents",
+            "body": "Version 0.1 of the Top 10 for Personal AI Agents gathers 52 incidents and demonstrations; in a test, Grok Bot and Meta's Muse refused to complete a $79 purchase at a fake store without asking first. Version 1.0 is expected around April 2027.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/owasp-top-10-personal-ai-agents-muse-grok",
+            "image": "https://media.thenextweb.com/2026/11/hands-black-payment-card-open-laptop-white-table.jpg"
+          },
+          {
+            "headline": "Anthropic, OpenAI and Meta expose Russian war recruitment scheme",
+            "body": "The operation was run by Skala Technologies, a Moscow software firm with at least 52 staff; a $390 ad campaign generated 1,153 leads, and of about 190 people who entered the pipeline in September, 61 had visas processed.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/anthropic-openai-and-meta-expose-russian-war-recruitment-scheme",
+            "image": "https://media.thenextweb.com/2026/12/ukraine-soldier-destroyed-building-kyiv.jpg"
+          },
+          {
+            "headline": "Police recover $200 million in stolen Nvidia chips",
+            "body": "In Southern California, a stop of a stolen truck led to a second trailer with more chips; two people were arrested, according to Fontana police.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/16/nvidia-chips-stolen-california-police",
+            "image": "https://images.axios.com/LTfZt6eVeM3iM9gHvKYMOjVe5Hw=/0x0:5300x2981/1366x768/2026/12/16/1797430121223.jpeg"
+          },
+          {
+            "headline": "Danish regulator says banks are slow on quantum-safe encryption",
+            "body": "Fewer than a third of the firms surveyed by Finanstilsynet have addressed quantum risk at board level; the regulator suggests households keep some cash and more than one payment method.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/denmark-fsa-banks-quantum-safe-encryption-warning",
+            "image": "https://media.thenextweb.com/2026/12/danish-flag-waving-blue-sky.jpg"
+          },
+          {
+            "headline": "Sovereignty overtakes trade war on European companies' calls",
+            "body": "In 2026, 3.9% of investor call transcripts mentioned sovereignty, versus 0.97% in 2024, and mentions of digital sovereignty grew more than nine-fold; China supplied 98% of the solar panels the EU imported.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/sovereignty-overtakes-trade-war-european-investor-calls",
+            "image": "https://media.thenextweb.com/2026/10/european-parliament-brussels-facade-eu-flag.jpg"
+          },
+          {
+            "headline": "Anna's Archive goes offline after apparent enforcement action",
+            "body": "The shadow library search engine's team says it lost access to its servers and that this is likely the end of the site; the collection is said to be largely backed up by volunteers. Spotify and record labels had won a $322 million judgment against the site.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
+            "image": "https://www.engadget.com/img/gallery/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/l-intro-1797505440.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Society, work and consumption",
+        "items": [
+          {
+            "headline": "Half of Americans fear AI threatens humanity",
+            "body": "An Economist/YouGov poll of 1,606 adults shows 52% seriously concerned and in favor of regulation; 12% think an AI takeover will happen soon, and concern reaches 63% among those 65 and older, versus 46% among 18- to 29-year-olds.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/16/ai-taking-over-world-poll-regulation",
+            "image": "https://images.axios.com/p6fFlY6y0VqbzoJery0wWtqOs3I=/0x0:1920x1080/1366x768/2026/12/16/1797436445340.jpg"
+          },
+          {
+            "headline": "Meta rolls out teen safety tools and pressures rivals",
+            "body": "It is the first phase of the $18 billion settlement with 52 state attorneys general; teens get a break reminder every 15 minutes of scrolling and, in February, a default two-hour daily limit. $5.3 billion depends on TikTok and YouTube adopting similar measures.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/16/meta-teen-safety-tools-rivals",
+            "image": "https://images.axios.com/LDvX0_TenCJt6PirV7WIqO9DiZg=/1366x768/smart/2024/11/01/160416-1730477056013.jpg"
+          },
+          {
+            "headline": "GLP-1 drugs force retailers to rethink clothing returns",
+            "body": "Nearly three-quarters of US GLP-1 users have dropped at least one clothing size and 42% two or more; 65% order several sizes and keep only what fits, adding pressure to a sector where almost 1 in 4 items was already returned.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804",
+            "image": "https://images.theconversation.com/files/776756/original/file-20261207-122-fw7ccz.jpg?ixlib=rb-4.1.1&rect=0%2C297%2C3600%2C1800&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "Free returns delay the final online purchase decision",
+            "body": "For 76% of consumers, free returns weigh on online purchases, and 46% have abandoned a purchase over inconvenient return options; e-commerce went from under 1% of US retail sales in 2000 to 17.9% in 2026.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/free-returns-let-online-shoppers-delay-their-final-purchase-decisions-changing-how-people-make-choices-297366",
+            "image": "https://images.theconversation.com/files/778732/original/file-20261215-62-t0mkp0.jpeg?ixlib=rb-4.1.1&rect=0%2C426%2C8192%2C4096&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "Overly specific feedback can hinder development",
+            "body": "A study of 1,718 employees at a European e-commerce company suggests specific praise helps people repeat what works, but detailed lists of weaknesses overwhelm them; criticism works better when a trusted manager explains why the behavior matters.",
+            "source": "Harvard Business Review",
+            "url": "https://hbr.org/2026/12/research-feedback-can-backfire-when-its-too-specific",
+            "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_16_2181904322.jpg"
+          },
+          {
+            "headline": "The social obligation to be happy at year's end",
+            "body": "December's emotional stocktaking can be healthy, but excessive self-criticism and unrealistic expectations take a toll; holiday sadness is not necessarily illness, and the author suggests realistic expectations, less comparison on social media and respecting one's own limits.",
+            "source": "The Conversation Brasil",
+            "url": "https://theconversation.com/obrigacao-social-de-ser-feliz-o-que-o-fim-do-ano-faz-com-nossas-emocoes-298959",
+            "image": "https://images.theconversation.com/files/777834/original/file-20261210-62-krv48b.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C6000%2C3000&q=45&auto=format&w=1356&h=668&fit=crop"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-16",
     "date": "2026-12-16",
     "displayDate": "12/16/2026",
