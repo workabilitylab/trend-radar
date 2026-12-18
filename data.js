@@ -15,6 +15,199 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-18",
+    "date": "2026-12-18",
+    "displayDate": "12/18/2026",
+    "weekday": "Friday",
+    "tag": "FRIDAY",
+    "edition": "12/18/2026",
+    "cover": "https://www.engadget.com/img/gallery/chatgpt-on-the-apple-watch-gives-you-access-to-its-dots-personal-agents/intro-1797584365.jpg",
+    "intro": "Overview of design, AI, environment and society over the last 24 hours. In the environment, natural gas gains ground among US Democrats, mining for batteries and data centers pollutes rivers worldwide and a low-cost manual washing machine now serves over 100,000 people; in design, Samsung readies a rugged phone with a swappable battery and 10 years of updates and a discarded bucket becomes a rolling table; in AI, ChatGPT arrives on Apple Watch, Mistral previews open-weight Mistral 5 and AI-powered cyberattacks outpace response capacity; in society, the EU fines TikTok €1.91 billion for addictive design and the UK weighs advising no smartphones for children under 11.",
+    "sections": [
+      {
+        "heading": "Environment, energy and resources",
+        "items": [
+          {
+            "headline": "Natural gas gains ground among US Democrats",
+            "body": "Affordability concerns, the AI-driven demand boom and Democratic wins in fossil fuel-producing states are raising gas's political standing; per the EIA, the gap between oil's and gas's shares of US energy consumption narrowed by nearly 90% from 2010 to 2025.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/18/natural-gas-gaining-ground-democrats",
+            "image": "https://images.axios.com/8gdrnkedJTOd0tAAeG0n87tePN4=/1366x768/smart/2022/03/11/020840-1646964520379.jpg"
+          },
+          {
+            "headline": "Mining for batteries and data centers is polluting rivers worldwide",
+            "body": "Copper, lithium and rare earth extraction is contaminating rivers in Tasmania, Thailand and Zambia, where a 2025 dam burst released about 50 million liters of acidic waste; a global assessment estimates metal mines affect nearly 480,000 km of river channels, and the IEA projects lithium demand will more than triple by 2040.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/tech-and-data-centers-insatiable-need-for-critical-minerals-mining-is-fueling-river-pollution-around-the-world-299173",
+            "image": "https://images.theconversation.com/files/778627/original/file-20261215-62-pkypcn.JPG?ixlib=rb-4.1.1&rect=0%2C859%2C5280%2C2640&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "US regulator approves gas pipeline for Oracle's $165B data center",
+            "body": "FERC voted 5-0 to approve the 28.7 km Green Chile pipeline, which will fuel Bloom fuel cells at Project Jupiter, Oracle's data center for OpenAI in New Mexico; the fuel cells' air permit remains under review into 2027 and the start date moved to February 1.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/ferc-approves-green-chile-pipeline-oracle-openai-project-jupiter",
+            "image": "https://media.thenextweb.com/2026/11/oracle-office-dubai-internet-city-3.jpg"
+          },
+          {
+            "headline": "Low-cost manual washing machine now serves over 100,000 people",
+            "body": "Created by former Dyson engineer Navjot Sawhney after seeing a neighbor in India spend up to 20 hours a week hand-washing clothes, the machine uses about 30 liters of water per 30-minute cycle and has reached more than a dozen countries.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/145707/Design-for-a-Low-Cost-Manual-Washing-Machine-Impacts-Over-100000-People",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1854674_lead_400_145707_.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Design, products and longevity",
+        "items": [
+          {
+            "headline": "Samsung rugged phone leaks with a hot-swap battery and 10 years of updates",
+            "body": "The Galaxy XCover8 Pro Scan combines a laser barcode scanner, NFC, a UHF RFID reader and a hot-swappable 5,000 mAh battery, with up to 10 years of security support and IP68; it could undercut enterprise scanners priced at $2,700 to $3,500.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/17/samsungs-leaked-upcoming-phone-gets-a-hot-swap-battery-and-10-years-of-security-updates/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/samsungs-leaked-upcoming-phone-gets-a-hot-swap-battery-and-10-years-of-security-updates/samsung_galaxy_xcover_8pro_1.jpg"
+          },
+          {
+            "headline": "Concept hides a pill dispenser inside a lamp",
+            "body": "Argon, by Jaehong Jeon (Hongik University), puts a pill dispenser in the Nest lamp and a body composition monitor in the Perch stool, bringing health care into everyday furniture; it is a concept, not a medical product.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/17/a-lamp-concept-quietly-hides-a-pill-dispenser-in-plain-sight/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/a-lamp-concept-quietly-hides-a-pill-dispenser-in-plain-sight/argon-012.jpg"
+          },
+          {
+            "headline": "Office desk concept offers privacy without a permanent cubicle",
+            "body": "Doyoon Kim's Cubit concept has an adjustable divider that rotates 90 degrees, a manual blind, a transparent rear display and a partly self-tilting surface; its electronics and sound-blocking have not been demonstrated.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/17/this-office-desk-concept-offers-privacy-without-a-permanent-cubicle/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/this-office-desk-concept-offers-privacy-without-a-permanent-cubicle/cubit-desk-privacy-concept-01.jpg"
+          },
+          {
+            "headline": "Transparent camera prints lo-fi photos without ink or a phone",
+            "body": "Pixelmods' DOTTS uses thermal printing to produce monochrome photos in 10 to 20 seconds, with a 0.3 MP sensor, a 2.4-inch screen, a 180-degree rotating lens and a 16 GB card.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/17/dotts-camera-prints-lo-fi-photos-without-ink-or-a-smartphone/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/dotts-camera-prints-lo-fi-photos-without-ink-or-a-smartphone/dotts-0.jpg"
+          },
+          {
+            "headline": "Rolling side table made from a discarded bucket",
+            "body": "Argentine designer Manuel Golub launched the Tachomesa, an end table made from a repurposed 5-gallon bucket with simplified casters and a pop-off top for storage; it costs 72,000 Argentine pesos, about $47.",
+            "source": "Core77",
+            "url": "https://www.core77.com/posts/145710/Manual-Golubs-Tachomesas-5-Gallon-Bucket-Rolling-End-Tables",
+            "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1854734_lead_400_145710_.jpg"
+          },
+          {
+            "headline": "Samsung previews a cooktop that lowers its own heat and an AI fridge",
+            "body": "Ahead of CES, Samsung showed an induction cooktop whose sensor detects boiling through vibration and lowers the heat automatically, plus a Bespoke AI fridge with AI Vision and a 6.8-inch screen; no prices or dates were given.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/",
+            "image": "https://www.engadget.com/img/gallery/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/intro-1797530965.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Artificial intelligence and technology",
+        "items": [
+          {
+            "headline": "ChatGPT arrives on Apple Watch with Dots personal agents",
+            "body": "OpenAI launched a ChatGPT app for Apple Watch with access to its Dots agents; it requires watchOS 26 and a paid plan (Plus, Pro, Business or Enterprise).",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+            "image": "https://www.engadget.com/img/gallery/chatgpt-on-the-apple-watch-gives-you-access-to-its-dots-personal-agents/intro-1797584365.jpg"
+          },
+          {
+            "headline": "Claude gets live translation and quick dictation",
+            "body": "Anthropic launched a beta dictation shortcut for desktop apps (which skips passwords and terminals) and live translation in mobile voice mode; it supports 60 languages for dictation and 50 for voice.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+            "image": "https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/intro-1797534305.jpg"
+          },
+          {
+            "headline": "Mistral previews Mistral 5 as two open-weight models built with Nvidia",
+            "body": "Mistral 5 Nano (95B parameters, 7B active) runs on a single H100, and Flash (422B, 24B active) nears DeepSeek's latest on benchmarks; both have a 1M-token context, and Flash costs $0.21 per million input tokens.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+            "image": "https://media.thenextweb.com/2026/10/mistral-logo-orange-red-white-pixel-grid.jpg"
+          },
+          {
+            "headline": "Physical Intelligence raises $1.5B and launches a robot model",
+            "body": "The startup reportedly raised $1.5 billion at a $20.6 billion valuation and launched π1, which keeps a robot on a task for nearly seven minutes, versus 39 seconds for its predecessor.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/physical-intelligence-1-5bn-20-6bn-valuation-pi1",
+            "image": "https://media.thenextweb.com/2026/12/physical-intelligence-robot-folding-clothes-bedroom.jpg"
+          },
+          {
+            "headline": "Faraday Future sells its EV business to bet on physical AI",
+            "body": "After 12 years and nearly $4 billion invested, with only 15 or 16 cars sold by January 2025, the company is seeking buyers for its auto unit and will focus on robotics.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
+            "image": "https://www.engadget.com/img/gallery/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/intro-1797538584.jpg"
+          },
+          {
+            "headline": "Google limits Search results for logged-out desktop users",
+            "body": "Logged-out desktop users now see only the first three pages (30 links) and get a sign-in prompt to verify they are human; mobile appears unaffected.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/",
+            "image": "https://www.engadget.com/img/gallery/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/intro-1797519482.jpg"
+          },
+          {
+            "headline": "AI is making cyberattacks move faster than the response",
+            "body": "Incident response firms are overwhelmed, and even clients on retainer may wait 24 to 48 hours for help; Palo Alto Networks' Unit 42 expects 30% more cases this year, each taking about 63% more time.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/18/cyber-attacks-incident-response-wait-times",
+            "image": "https://images.axios.com/aOc4_HQXza4G1rNgrBOS95Jvygc=/0x0:1920x1080/1366x768/2026/12/17/1797529876656.jpeg"
+          },
+          {
+            "headline": "AI is rewriting the economics of fraud",
+            "body": "AI agents can run scams around the clock, reaching thousands of victims with personalized interactions at low cost; the authors argue companies should use the data they already collect to anticipate and disrupt attacks.",
+            "source": "Harvard Business Review",
+            "url": "https://hbr.org/2026/12/ai-is-rewriting-the-economics-of-fraud",
+            "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_17_1411795095.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Society, work and digital childhood",
+        "items": [
+          {
+            "headline": "EU fines TikTok €1.91B for addictive design",
+            "body": "The largest Digital Services Act penalty so far comes with orders to disable features such as infinite scroll, add screen-time breaks and keep minors off the app at night; TikTok will appeal.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design",
+            "image": "https://media.thenextweb.com/2026/12/berlaymont-european-commission-eu-flags-brussels.jpg"
+          },
+          {
+            "headline": "Google expected parents and schools to resist Gemini for kids",
+            "body": "Documents from a settled FTC case, reported by the New York Times, indicate Google anticipated objections when it turned Gemini on by default for supervised under-13 accounts in 2025; Google disputes this and says the app is now off by default for those accounts.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+            "image": "https://www.engadget.com/img/gallery/google-was-reportedly-aware-schools-wouldnt-like-gemini-being-forced-on-children/intro-1797552368.jpg"
+          },
+          {
+            "headline": "UK to consult on advising no smartphones before age 11",
+            "body": "The consultation comes ahead of an under-16 social media ban due in May; the earlier national consultation drew over 116,000 responses, and the share of children encountering age checks rose from 30% to 47%.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/uk-guidance-parents-smartphones-under-11s",
+            "image": "https://media.thenextweb.com/2026/12/child-smartphone-covering-face.jpg"
+          },
+          {
+            "headline": "New York passes law limiting Amazon's control over delivery drivers",
+            "body": "The Delivery Protection Act restricts Amazon's power over subcontracted delivery firms; Amazon says the law could add a fee of up to $5 per order and put 5,000 jobs and over 40 delivery businesses at risk.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
+            "image": "https://www.engadget.com/img/gallery/nyc-passes-bill-limiting-amazons-control-over-delivery-drivers/intro-1797450950.jpg"
+          },
+          {
+            "headline": "New US COVID wave is bigger than it looks",
+            "body": "A Tulane University project estimates 2.3 million new cases a day and 1 in 21 Americans actively infectious, which would put the wave among the three largest ever; the CDC reports national levels as low but rising.",
+            "source": "Axios",
+            "url": "https://www.axios.com/2026/12/18/new-covid-cases-wave-variant",
+            "image": "https://images.axios.com/vkE6d2OTgnxOOVwxxM1cIxuu29Q=/1366x768/smart/2022/04/27/183633-1651084593340.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-17",
     "date": "2026-12-17",
     "displayDate": "12/17/2026",
