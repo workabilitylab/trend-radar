@@ -15,6 +15,191 @@
 
 window.EDITIONS = [
   {
+    "id": "2026-12-21",
+    "date": "2026-12-21",
+    "displayDate": "12/21/2026",
+    "weekday": "Monday",
+    "tag": "MONDAY",
+    "edition": "12/21/2026",
+    "cover": "https://images.theconversation.com/files/779558/original/file-20261218-62-93xcrv.jpg?ixlib=rb-4.1.1&rect=0%2C512%2C8621%2C4310&q=45&auto=format&w=1356&h=668&fit=crop",
+    "intro": "Overview of design, AI, environment and society since Friday's edition, covering the weekend. In the environment, November was the first month with Earth more than 2 °C above preindustrial levels, India's data center boom faces pushback over water shortages and Brazil still spends far more on disaster response than on prevention; in design, IKEA turns a jacket into a travel closet, a motorized walker helps older adults stand up and a tiny Honda van gets a 2.2 m bed; in AI, Fender walks back instructions that steered shopping agents to its own store, Meta will use Muse chats for ads and a whistleblower questions the AI behind US air traffic control; in society, experts warn AI could shrink Europe's tax revenues and Tidal pulls millions of AI-made tracks.",
+    "sections": [
+      {
+        "heading": "Environment, climate and energy",
+        "items": [
+          {
+            "headline": "November was the first month above 2 °C of warming",
+            "body": "Average global surface air temperature in November 2026 was more than 2 °C above preindustrial levels, a first in modern records; El Niño explains only part of an extreme year that brought 21 billion-dollar disasters in the US ($50B in damage and over 200 deaths) and a Himalayan glacier collapse that killed nearly 5,400 people in Nepal and China.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer-299417",
+            "image": "https://images.theconversation.com/files/779558/original/file-20261218-62-93xcrv.jpg?ixlib=rb-4.1.1&rect=0%2C512%2C8621%2C4310&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "India's data center boom runs into water shortages",
+            "body": "In Thane, near Mumbai, residents are fighting a 422 MW Amazon data center in an area that was about 50 million liters of water short per day last month; the country has seen 39 data center disputes, 36 of them this year, and S&P expects 60% to 80% of India's data centers to face high water stress this decade.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/india-data-centres-water-backlash-amazon-thane",
+            "image": "https://media.thenextweb.com/2026/12/atal-setu-mumbai-trans-harbour-link-bay.jpg"
+          },
+          {
+            "headline": "Brazil spends more reacting to disasters than preventing them",
+            "body": "From 2012 to 2023, of the R$21.79 billion paid out by the federal risk and disaster management program, 69.4% went to response and recovery and only 27.6% to prevention; in 2025, 58.4% of municipalities (3,255) were still in the two lowest civil defense capacity tiers, 480 fewer than in 2024.",
+            "source": "The Conversation Brasil",
+            "url": "https://theconversation.com/defesa-civil-o-que-a-proxima-gestao-federal-precisa-mudar-para-proteger-melhor-a-populacao-299059",
+            "image": "https://images.theconversation.com/files/779790/original/file-20261220-62-uwtuf2.jpg?ixlib=rb-4.1.1&rect=0%2C1012%2C7148%2C3574&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "Pricey gas pushed Americans toward transit and bikeshare",
+            "body": "With gas peaking at $4.48 a gallon in May after the Iran war began, transit ridership in June was 8% above June 2025 and bikeshare use rose 13% in July; still, only about 3% of American workers commute by transit.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/after-iran-war-began-americans-sought-transportation-options-less-dependent-on-costly-gas-294004",
+            "image": "https://images.theconversation.com/files/778782/original/file-20261215-63-yfwsb2.jpg?ixlib=rb-4.1.1&rect=0%2C409%2C4900%2C2450&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "Wildland managers choose to resist, accept or direct climate change",
+            "body": "The US and Europe take different paths to adapting landscapes: the American tradition shaped by the 1964 Wilderness Act tends to leave areas unmanaged, while European rewilding projects use, for example, the tauros, cattle bred from eight strains to resemble the extinct aurochs.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/how-wildland-managers-in-us-and-europe-are-adapting-to-a-changing-climate-293416",
+            "image": "https://images.theconversation.com/files/779178/original/file-20261216-62-n1uvm9.jpg?ixlib=rb-4.1.1&rect=0%2C1020%2C8164%2C4082&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "Crux raises $100M to finance clean energy",
+            "body": "The financing platform closed a Series C led by G2 Venture Partners and CalSTRS; since 2023 it has worked on more than 220 deals totaling over 14 GW, and its AI agents now take more than 10,000 actions a month, 100 times the 2025 level.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/crux-series-c-100m-clean-energy-financing-ai",
+            "image": "https://media.thenextweb.com/2026/12/crux-founders-alfred-johnson-allen-kramer.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Design, products and longevity",
+        "items": [
+          {
+            "headline": "IKEA designs a jacket that doubles as a travel closet",
+            "body": "The Storage Jacket prototype, by Gilles Asquin for Droga5 London and IKEA, has a zippered compartment for hanging clothes on one side and pockets inspired by SKUBB organizers on the other, plus room for shoes; it is a campaign piece for Saudi Arabia and Bahrain and will not be sold.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/19/ikeas-oversized-jacket-has-a-hidden-closet-in-its-lining/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/ikeas-oversized-jacket-has-a-hidden-closet-in-its-lining/storage-jacket-01.jpg"
+          },
+          {
+            "headline": "A motorized walker lifts users up and lowers them if they start to fall",
+            "body": "The concept by Wang Zefeng and Sheng Chuanxin of Huzhou Normal University won the student category of the 2026 European Product Design Award; the armrests rise about 25 cm to help users stand, but for now the project exists only as renders and simulations.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/18/a-motorized-walker-that-lifts-you-out-of-your-seat-and-lowers-you-if-you-start-to-fall/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/665585/getup_smart_walker_1.jpg"
+          },
+          {
+            "headline": "A tiny Honda van gets a 2.2-meter bed without growing",
+            "body": "The Japanese camper kit extends the mattress over the folded passenger seat to about 2.26 m and, in higher trims, adds a swiveling sink and a 1.5 m shower hose; in Japan the Active kit starts at ¥712,800, excluding the van and installation.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/19/a-tiny-honda-van-gets-a-7-foot-bed-without-growing-bigger/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/a-tiny-honda-van-gets-a-7-foot-bed-without-growing-bigger/next-camper-01.jpg"
+          },
+          {
+            "headline": "A self-cleaning litter box uses AI to watch a cat's health",
+            "body": "Priced from $279 to $399 at launch (against a $599 list price), the box recognizes each cat by its face and logs visit times and durations, helping spot signs of illness; a cleaning cycle takes up to three minutes and there is no subscription.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/18/this-279-self-cleaning-litter-box-can-spot-a-sick-cat-before-you-can/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/this-279-self-cleaning-litter-box-can-spot-a-sick-cat-before-you-can/hanakuto_litter_tray_1.jpeg"
+          },
+          {
+            "headline": "Childhood toys inspire a Victorian home renovation in London",
+            "body": "Minty House, by Peter Morris Architects in West Hampstead, gained an extended kitchen with four round skylights and one square one, plus cladding in a lightweight polystyrene-based imitation stone shaped with a heated wire.",
+            "source": "Yanko Design",
+            "url": "https://www.yankodesign.com/2026/12/18/childhood-toys-become-the-architectural-blueprint-for-this-playful-victorian-home-renovation/",
+            "image": "https://www.yankodesign.com/images/design_news/2026/12/childhood-toys-become-the-architectural-blueprint-for-this-playful-victorian-home-renovation/Minty_house_architecture_01.jpg"
+          },
+          {
+            "headline": "Foldable phones finally went mainstream in 2026",
+            "body": "Sales of Samsung's latest Z Fold lineup reportedly jumped 45%, and Apple's 254 g iPhone Duo entered the category; even so, foldables still account for only about 2% of phone sales, according to Counterpoint.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/",
+            "image": "https://www.engadget.com/img/gallery/foldable-phones-finally-went-mainstream-in-2026/l-intro-1797279809.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Artificial intelligence, agents and privacy",
+        "items": [
+          {
+            "headline": "Fender walks back shopping-agent instructions that favored its own store",
+            "body": "The online store's agents.md file told AI assistants to prefer Fender gear and buy direct, avoiding dealers; after accusations of prompt injection, the company changed the text on December 17 so agents ask whether the user prefers to shop online or in store.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
+            "image": "https://www.engadget.com/img/gallery/fender-changes-its-online-stores-instructions-for-ai-agents-after-accusations-of-prompt-injection/l-intro-1797633667.jpg"
+          },
+          {
+            "headline": "Meta will use Muse conversations to personalize ads",
+            "body": "The \"Interests\" connector reaches most regions in the coming days and is on by default for new users; ad use on Facebook and Instagram starts no earlier than March 31, and switching it off does not remove what was already shared.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+            "image": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg"
+          },
+          {
+            "headline": "Whistleblower says US air traffic AI puts flights at risk",
+            "body": "The SMART tool from Air Space Intelligence, under an $875 million, 12-year FAA contract, went nationwide on November 10; the whistleblower's letter lists four cases in which local controllers asked for clarity or overrode the system.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/faa-ai-air-traffic-whistleblower-smart-rejent",
+            "image": "https://media.thenextweb.com/2026/12/air-traffic-control-tower-plane-landing-dusk.jpg"
+          },
+          {
+            "headline": "OpenAI researchers often can't tell what their agents decided",
+            "body": "In an internal quiz, researchers did not know what their Codex agents had done 43% of the time; Codex made 16 times as many research design decisions in November as in April, and fewer than half of them appeared in its final answer.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study",
+            "image": "https://media.thenextweb.com/2026/11/chatgpt-app-iphone-wooden-table-openai-logo.jpg"
+          },
+          {
+            "headline": "iOS now adds an invisible watermark to AI-edited photos",
+            "body": "iOS 27.2 applies Google DeepMind's SynthID to images created or altered with tools such as Clean Up, Extend and Image Playground; crops and color tweaks add no mark, and the watermark does not distinguish small touch-ups from fully generated images.",
+            "source": "Engadget",
+            "url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+            "image": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg"
+          },
+          {
+            "headline": "Viral clips cast GPT-6.3 Astra as a spy tool",
+            "body": "Tests showed the model guessing a phone PIN within 10 tries in four of five videos with the screen hidden and reconstructing shredded documents; in OpenAI's own system card, compliance on personal data in video fell from 82.4% to 79.2%.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents",
+            "image": "https://media.thenextweb.com/2026/09/OpenAI-Astra.jpg"
+          }
+        ]
+      },
+      {
+        "heading": "Society, work and culture",
+        "items": [
+          {
+            "headline": "AI could shrink tax revenues in Europe",
+            "body": "Experts quoted by the FT warn automation could erode the labor tax base in countries where social spending tops 25% of GDP (versus under 20% in the US); in 2025 only two notable AI models came from Europe, against 50 from the US, and the EU is weighing a 3% digital services tax.",
+            "source": "The Next Web",
+            "url": "https://thenextweb.com/news/europe-ai-tax-revenues-labour-tax-base-ft",
+            "image": "https://media.thenextweb.com/2026/11/european-parliament-strasbourg-hemicycle-empty-blue-seats.jpg"
+          },
+          {
+            "headline": "Tidal bans AI-made music, but listeners are split",
+            "body": "The ban, in effect since December 9, is expected to remove about 29 million tracks from the catalog; 43% of tracks delivered to the service in a recent quarter were fully AI-generated. In a survey, 88% preferred human music, yet people who heard 60 seconds of an AI track rated it almost as well as those who thought it was human-made.",
+            "source": "The Conversation",
+            "url": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
+            "image": "https://images.theconversation.com/files/779669/original/file-20261218-76-9h149i.jpg?ixlib=rb-4.1.1&rect=0%2C644%2C5200%2C2600&q=45&auto=format&w=1356&h=668&fit=crop"
+          },
+          {
+            "headline": "Americans use AI more and worry about it more",
+            "body": "In Pew's 2026 roundup, 49% of US adults use chatbots (up from 33% in 2024), 72% say AI is advancing too fast, 71% expect fewer jobs within 20 years and 52% believe it will hurt the environment, more than double the 2024 share.",
+            "source": "Pew Research Center",
+            "url": "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/"
+          },
+          {
+            "headline": "Leading in a second language without losing confidence",
+            "body": "Executives who lead in a non-native language may start doubting their abilities and can also face bias; the author suggests separating fluency from authority, prioritizing connection over perfection and staying anchored in purpose.",
+            "source": "Harvard Business Review",
+            "url": "https://hbr.org/2026/12/leading-in-your-second-language",
+            "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_18_2280263032.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-18",
     "date": "2026-12-18",
     "displayDate": "12/18/2026",
